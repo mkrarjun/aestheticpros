@@ -1,0 +1,883 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='utf-8'/>
+<meta content='width=device-width,initial-scale=1' name='viewport'/>
+<title><data:blog.pageTitle/></title>
+<b:include data='blog' name='all-head-content'/>
+<link href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;600;900&amp;display=swap' rel='stylesheet'/>
+<script async='async' crossorigin='anonymous' src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4234193244917211'/>
+<b:skin><![CDATA[
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#0b0b0b;color:#ece5d8;font-family:Inter,Arial,sans-serif;overflow-x:hidden;overflow-anchor:none}body{padding-bottom:64px}a{color:#e8c766}img{max-width:100%;height:auto}body::before{content:'';position:fixed;top:0;left:0;height:2px;width:100%;background:#c9a227;transform-origin:0 50%;animation:apProgress linear;animation-timeline:scroll(root block);z-index:1000}@keyframes apProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes apShimmer{from{background-position:200% 50%}to{background-position:-100% 50%}}
+.ap-header{width:min(1180px,94vw);margin:0 auto;padding:28px 0 18px;text-align:left}.ap-brand{text-decoration:none;display:block}.ap-brand-name{display:block;font-weight:900;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(26px,6vw,44px);line-height:1.15;background:linear-gradient(100deg,#8a6a1f,#d4af37 35%,#fff3c4 50%,#d4af37 65%,#8a6a1f);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 0 14px rgba(212,175,55,.55));animation:apShimmer 3.2s linear infinite}.ap-brand-tag{display:block;margin-top:8px;font-size:13px;letter-spacing:.08em;color:#ece5d8}.ap-nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:22px;padding:16px 0;border-top:1px solid rgba(184,155,94,.35);border-bottom:1px solid rgba(184,155,94,.35)}.ap-nav a,.ap-tools>span{color:#f4efe4;text-decoration:none;letter-spacing:.14em;font-size:12px;text-transform:uppercase;cursor:pointer}.ap-tools{position:relative}.ap-tools-menu{display:none;position:absolute;top:100%;left:0;min-width:260px;background:#111;border:1px solid rgba(184,155,94,.5);padding:10px 0;z-index:1001}.ap-tools:hover .ap-tools-menu,.ap-tools:focus-within .ap-tools-menu{display:block}.ap-tools-menu a{display:block;padding:10px 18px;white-space:nowrap}.ap-tools-menu a:hover{background:#1a1a1a}
+.ap-wrap{width:min(1180px,94vw);margin:0 auto}.ap-home section{padding:96px 28px}.ap-hero{padding-top:64px!important}.ap-home h2,.ap-home h3,h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;color:#f4efe4}.ap-hero h2{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:28px 0 20px}.ap-home p,.post-body p{line-height:1.7;color:#cfc7b4}.ap-eyebrow{letter-spacing:.22em;font-size:11px;color:#b89b5e}.ap-cta a{display:inline-block;padding:14px 26px;margin:10px 10px 0 0;border:1px solid #b89b5e;color:#f4efe4;text-decoration:none;letter-spacing:.14em;font-size:12px}.ap-row{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;padding:26px 0;border-top:1px solid rgba(184,155,94,.35);color:#ece5d8;text-decoration:none}.ap-row h3{margin:0;font-size:28px}.ap-row p{margin:6px 0 0}.ap-num{color:#b89b5e;font-family:'Cormorant Garamond',Georgia,serif}.ap-hero-img{width:100%;max-height:72vh;aspect-ratio:16/10;object-fit:cover;object-position:center;display:block;margin-top:36px}
+.post{padding:64px 28px;border-top:1px solid rgba(184,155,94,.25)}body:has(.ap-home) #ap-main .post{padding:30px 28px}body:has(.ap-home) #ap-main .post-title{font-size:32px;margin:0}.post-title{font-size:clamp(34px,5vw,56px);line-height:1.1;margin:0 0 18px}.post-title a{color:#f4efe4;text-decoration:none}.post-body{max-width:66ch;line-height:1.75;font-size:17px}.post-body h2{margin-top:2.2em}.post-body>p:first-of-type::first-letter{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.2em;float:left;line-height:.85;padding-right:12px;color:#e8c766}input,select,textarea{background:#111;color:#fff;border:1px solid rgba(184,155,94,.6);border-radius:10px;padding:14px;font-size:16px;max-width:100%}button{background:#1a1a1a;color:#f4efe4;border:1px solid #b89b5e;border-radius:10px;padding:14px 22px;font-size:16px;cursor:pointer}.ap-footer{width:min(1180px,94vw);margin:0 auto;padding:64px 28px;border-top:1px solid rgba(184,155,94,.35);color:#cfc7b4}.ap-footer a{margin-right:18px;color:#f4efe4;text-decoration:none;letter-spacing:.12em;font-size:12px}.ap-calcs{position:fixed;left:0;right:0;bottom:0;background:#0b0b0b;border-top:1px solid rgba(184,155,94,.5);padding:12px 16px;display:flex;gap:16px;overflow-x:auto;white-space:nowrap;z-index:999}.ap-calcs a{color:#f4efe4;text-decoration:none;font-size:12px;letter-spacing:.12em}x,[class*='x{display:none!important}
+@media(max-width:700px){.ap-home section{padding:64px 20px}.ap-hero{padding-top:40px!important}.ap-row{grid-template-columns:44px 1fr}.ap-row span:last-child{display:none}.post{padding:48px 20px}.ap-tools-menu{position:static;border:none;padding:6px 0 6px 14px}}
+]]></b:skin>
+</head>
+<body>
+<header class='ap-header'>
+<a class='ap-brand' href='/'><span class='ap-brand-name'>AESTHETICPROS</span><span class='ap-brand-tag'>Personal Guidance. Real Experience.</span></a>
+<nav class='ap-nav'><a href='/p/training.html'>Training</a><a href='/p/nutrition.html'>Nutrition</a><a href='/p/recovery.html'>Recovery</a><a href='/p/style-matrix-ultra.html'>Style</a><a href='/p/mindset.html'>Mindset</a><span class='ap-tools' tabindex='0'><span>Tools &#9662;</span><span class='ap-tools-menu'><a href='/p/tools-tdee-protein-streak-logger.html'>TDEE &amp; Protein</a><a href='/p/skin-architect-ultra.html'>Skin Architect Ultra</a><a href='/p/style-matrix-ultra.html'>Style Matrix Ultra</a><a href='/p/cafe-protein-ultra.html'>Cafe Protein Ultra</a><a href='/p/coach-ultra.html'>Coach Ultra</a><a href='/p/body-lab-ultra.html'>Body Lab Ultra</a><a href='/p/aura-ultra.html'>Aura Ultra</a><a href='/p/start-here-aestheticpros-editorial.html'>Aesthetic Check-In</a></span></span><a href='/p/coach-ultra.html'>Personal Guidance</a><a href='/p/medical-encyclopedia-z.html'>Medical Encyclopedia</a><a href='/p/about.html'>About</a><a href='/p/contact-us.html'>Contact</a></nav>
+</header>
+<b:if cond='data:view.isHomepage'>
+<main class='ap-wrap ap-home'>
+<section class='ap-hero'><h2>Look sharp. Live disciplined.</h2><p>Health, fitness and aesthetic lifestyle &#8212; personal guidance from a doctor with 8 years of fitness experience, without extremes or guesswork.</p><p class='ap-cta'><a href='/p/start-here-aestheticpros-editorial.html'>START HERE</a><a href='/p/coach-ultra.html'>PERSONAL GUIDANCE</a></p><img alt='Golden wireframe torso sculpture' class='ap-hero-img' fetchpriority='high' height='1200' loading='eager' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi92dUhoJdGkF9bjru0dfZ7y_9x619fZLAX2HraG4jA4eX-zpiCpITYhHr07W8cGxxgulkfnD6-PYKqlhU962s32sXtgPeRr046mlhiyVvTJLsZkp6m6dBv6p64WrGIWIypnctDofSyZECX_bgXE06bdZEwU4KYfK4iUOuQYDjPKaJDa-LsIR0VFKa9fJQ/w800/aestheticpros-golden-torso-hero.jpg' width='800'/></section>
+<section><p class='ap-eyebrow'>01 &#8212; MANIFESTO</p><h2>Discipline is the aesthetic.</h2><p>Train with intent. Eat with structure. Dress with restraint. Recover like it matters &#8212; because it does.</p></section>
+<section><p class='ap-eyebrow'>02 &#8212; THE FIVE ROOMS</p><a class='ap-row' href='/p/training.html'><span class='ap-num'>I</span><span><h3>Training</h3><p>Strength, proportion and progressive overload.</p></span><span>&#8594;</span></a><a class='ap-row' href='/p/nutrition.html'><span class='ap-num'>II</span><span><h3>Nutrition</h3><p>Protein-first Indian meals that fit real life.</p></span><span>&#8594;</span></a><a class='ap-row' href='/p/recovery.html'><span class='ap-num'>III</span><span><h3>Recovery</h3><p>Sleep, steps and stress &#8212; the quiet multipliers.</p></span><span>&#8594;</span></a><a class='ap-row' href='/p/style-matrix-ultra.html'><span class='ap-num'>IV</span><span><h3>Style</h3><p>Colour, fit and grooming with restraint.</p></span><span>&#8594;</span></a><a class='ap-row' href='/p/mindset.html'><span class='ap-num'>V</span><span><h3>Mindset</h3><p>Habit systems that survive bad weeks.</p></span><span>&#8594;</span></a></section>
+<section><p class='ap-eyebrow'>03 &#8212; EXPERIENCE JOURNAL</p><a class='ap-row' href='/2026/12/vitamin-d-deficiency-india-symptoms.html'><span class='ap-num'>01</span><span><h3>Vitamin D Deficiency in India</h3><p>Symptoms, test and treatment.</p></span><span>&#8594;</span></a><a class='ap-row' href='/2026/12/pcos-india-symptoms-weight-loss-plan.html'><span class='ap-num'>02</span><span><h3>PCOS in India</h3><p>Evidence-based, cited, sustainable.</p></span><span>&#8594;</span></a></section>
+<section><p class='ap-eyebrow'>04 &#8212; PERSONAL GUIDANCE</p><h2>Tools. One standard.</h2><p>Skin, Style, Cafe, Coach, Body and Aura Ultra tools with their method stated on every page.</p><p class='ap-cta'><a href='/p/coach-ultra.html'>ENTER PERSONAL GUIDANCE</a></p></section>
+<section><p class='ap-eyebrow'>05 &#8212; FOUNDER</p><h2>Built by a doctor.</h2><p>Arjun &#8212; doctor, founder of AestheticPros, 8 years of fitness experience.</p><p class='ap-cta'><a href='/p/about.html'>ABOUT</a><a href='/p/contact-us.html'>CONTACT</a></p></section>
+<section><p class='ap-eyebrow'>06 &#8212; LIBRARY</p><a class='ap-row' href='/p/start-here-aestheticpros-editorial.html'><span class='ap-num'>I</span><span><h3>Start Here</h3><p>Guides, hubs and the Essentials.</p></span><span>&#8594;</span></a><a class='ap-row' href='/p/medical-encyclopedia-z.html'><span class='ap-num'>II</span><span><h3>Medical Encyclopedia</h3><p>Body-system entries behind a clinician-review gate.</p></span><span>&#8594;</span></a><a class='ap-row' href='/p/tools-tdee-protein-streak-logger.html'><span class='ap-num'>III</span><span><h3>Tools</h3><p>Ultra tools, TDEE and BMI.</p></span></a></section>
+</main>
+</b:if>
+<main class='ap-wrap' id='ap-main'>
+<b:section id='main' showaddelement='yes'>
+  <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+    <b:widget-settings>
+      <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+      <b:widget-setting name='commentLabel'>Comments</b:widget-setting>
+      <b:widget-setting name='showShareButtons'>true</b:widget-setting>
+      <b:widget-setting name='authorLabel'>by</b:widget-setting>
+      <b:widget-setting name='showCommentLink'>false</b:widget-setting>
+      <b:widget-setting name='showAuthor'>false</b:widget-setting>
+      <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+      <b:widget-setting name='timestampLabel'/>
+      <b:widget-setting name='reactionsLabel'/>
+      <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+      <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+      <b:widget-setting name='showLabels'>false</b:widget-setting>
+      <b:widget-setting name='showLocation'>false</b:widget-setting>
+      <b:widget-setting name='postLabelsLabel'>Tags</b:widget-setting>
+      <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+      <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+      <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+      <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+      <b:widget-setting name='showReactions'>false</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+<b:loop values='data:posts' var='post'>
+<article class='post'>
+<h1 class='post-title'><a expr:href='data:post.url'><data:post.title/></a></h1>
+<b:if cond='!data:view.isHomepage'><div class='post-body'><data:post.body/></div></b:if>
+<b:if cond='data:view.isHomepage'><p><a expr:href='data:post.url'>Read &#8594;</a></p></b:if>
+</article>
+</b:loop>
+<b:if cond='data:blog.olderPageUrl'><p><a expr:href='data:blog.olderPageUrl'>Older posts</a></p></b:if>
+<b:if cond='data:blog.newerPageUrl'><p><a expr:href='data:blog.newerPageUrl'>Newer posts</a></p></b:if>
+</b:includable>
+    <b:includable id='aboutPostAuthor'>
+  <div class='author-name'>
+    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+      <span>
+        <data:post.author.name/>
+      </span>
+    </a>
+  </div>
+  <div>
+    <span class='author-desc'>
+      <data:post.author.aboutMe/>
+    </span>
+  </div>
+</b:includable>
+    <b:includable id='addComments'>
+  <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:message name='messages.postAComment'/>
+  </a>
+</b:includable>
+    <b:includable id='blogThisShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+    <b:includable id='bylineByName' var='byline'>
+  <b:switch var='data:byline.name'>
+  <b:case value='share'/>
+    <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+  <b:case value='comments'/>
+    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+  <b:case value='location'/>
+    <b:include cond='data:post.location' name='postLocation'/>
+  <b:case value='timestamp'/>
+    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+  <b:case value='author'/>
+    <b:include name='postAuthor'/>
+  <b:case value='labels'/>
+    <b:include cond='data:post.labels' name='postLabels'/>
+  <b:case value='icons'/>
+    <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+  </b:switch>
+</b:includable>
+    <b:includable id='bylineRegion' var='regionItems'>
+  <b:loop values='data:regionItems' var='byline'>
+    <b:include data='byline' name='bylineByName'/>
+  </b:loop>
+</b:includable>
+    <b:includable id='commentAuthorAvatar'>
+  <div class='avatar-image-container'>
+    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+  </div>
+</b:includable>
+    <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+    <b:includable id='commentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+    <b:includable id='commentFormIframeSrc' var='post'>
+  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+    <b:includable id='commentItem' var='comment'>
+  <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+    <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+    <div class='comment-block'>
+      <div class='comment-author'>
+        <b:if cond='data:comment.authorUrl'>
+          <b:message name='messages.authorSaidWithLink'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+            <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+          </b:message>
+        <b:else/>
+          <b:message name='messages.authorSaid'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+          </b:message>
+        </b:if>
+      </div>
+      <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+        <data:comment.body/>
+      </div>
+      <div class='comment-footer'>
+        <span class='comment-timestamp'>
+          <a expr:href='data:comment.url' title='comment permalink'>
+            <data:comment.timestamp/>
+          </a>
+          <b:include data='comment' name='commentDeleteIcon'/>
+        </span>
+      </div>
+    </div>
+  </div>
+</b:includable>
+    <b:includable id='commentList' var='comments'>
+  <div id='comments-block'>
+    <b:loop values='data:comments' var='comment'>
+      <b:include data='comment' name='commentItem'/>
+    </b:loop>
+  </div>
+</b:includable>
+    <b:includable id='commentPicker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threadedComments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+    <b:includable id='comments' var='post'>
+  <section expr:class='&quot;comments&quot; + (data:post.embedCommentForm ? &quot; embed&quot; : &quot;&quot;)' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+    <b:if cond='data:post.allowComments'>
+
+      <b:include name='commentsTitle'/>
+
+      <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+        <b:include cond='data:post.comments' data='post.comments' name='commentList'/>
+      </div>
+
+      <b:if cond='data:post.commentPagingRequired'>
+        <div class='paging-control-container'>
+          <b:if cond='data:post.hasOlderLinks'>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+              <data:messages.oldest/>
+            </a>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+              <data:messages.older/>
+            </a>
+          </b:if>
+
+          <span class='comment-range-text'>
+            <data:post.commentRangeText/>
+          </span>
+
+          <b:if cond='data:post.hasNewerLinks'>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+              <data:messages.newer/>
+            </a>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+              <data:messages.newest/>
+            </a>
+          </b:if>
+        </div>
+      </b:if>
+
+      <div class='footer'>
+        <b:if cond='data:post.embedCommentForm'>
+          <b:if cond='data:post.allowNewComments'>
+            <b:include data='post' name='commentForm'/>
+          <b:else/>
+            <data:post.noNewCommentsText/>
+          </b:if>
+        <b:else/>
+          <b:if cond='data:post.allowComments'>
+            <b:include data='post' name='addComments'/>
+          </b:if>
+        </b:if>
+      </div>
+    </b:if>
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+    <b:includable id='commentsLink'>
+  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:if cond='data:post.numberOfComments &gt; 0'>
+      <b:message name='messages.numberOfComments'>
+        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+      </b:message>
+    <b:else/>
+      <data:messages.postAComment/>
+    </b:if>
+  </a>
+</b:includable>
+    <b:includable id='commentsLinkIframe'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+    <b:includable id='commentsTitle'>
+  <h3 class='title'><data:messages.comments/></h3>
+</b:includable>
+    <b:includable id='defaultAdUnit'>
+  <ins class='adsbygoogle' data-ad-format='auto' expr:data-ad-client='data:adClientId ?: data:blog.adsenseClientId' expr:data-ad-host='data:blog.adsenseHostId' expr:style='data:style ?: &quot;display: block;&quot;'>
+    <b:attr cond='not data:blog.analytics4' expr:value='data:blog.analyticsAccountNumber' name='data-analytics-uacct'/>
+  </ins>
+  <script>
+   (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</b:includable>
+    <b:includable id='emailPostIcon'>
+  <span class='byline post-icons'>
+    <!-- email post links -->
+    <span class='item-action'>
+      <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+        <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+      </a>
+    </span>
+  </span>
+</b:includable>
+    <b:includable id='facebookShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+    <b:includable id='feedLinks'>
+  <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:post.allowComments and data:post.feedLinks'>
+          <b:include data='post.feedLinks' name='feedLinksBody'/>
+        </b:if>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:messages.subscribeTo/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+    <b:includable id='footerBylines'>
+  <b:if cond='data:widgets.Blog.first.footerBylines'>
+    <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+      <b:if cond='not data:region.items.empty'>
+        <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+          <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+            <b:include data='region.items' name='bylineRegion'/>
+          </b:with>
+        </div>
+      </b:if>
+    </b:loop>
+  </b:if>
+</b:includable>
+    <b:includable id='googlePlusShare'>
+</b:includable>
+    <b:includable id='headerByline'>
+  <b:if cond='data:widgets.Blog.first.headerByline'>
+    <div class='post-header'>
+      <div class='post-header-line-1'>
+        <b:with value='&quot;header-1&quot;' var='regionName'>
+          <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+        </b:with>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='homePageLink'>
+  <a class='home-link' expr:href='data:blog.homepageUrl'>
+    <data:messages.home/>
+  </a>
+</b:includable>
+    <b:includable id='iframeComments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+    <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='linkShare'>
+  <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+    <b:includable id='nextPageLink'>
+  <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+    <data:messages.olderPosts/>
+  </a>
+</b:includable>
+    <b:includable id='otherSharingButton'>
+  <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+    <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+      <b:include name='sharingPlatformIcon'/>
+    </b:with>
+    <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+  </span>
+</b:includable>
+    <b:includable id='platformShare'>
+  <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+    <span class='share-button-link-text'>
+      <data:platform.shareMessage/>
+    </span>
+  </a>
+</b:includable>
+    <b:includable id='post' var='post'>
+  <div class='post'>
+    <b:include data='post' name='postMeta'/>
+    <b:include data='post' name='postTitle'/>
+    <b:include name='headerByline'/>
+    <b:if cond='data:view.isSingleItem'>
+      <b:include data='post' name='postBody'/>
+    <b:else/>
+      <b:include data='post' name='postBodySnippet'/>
+      <b:include data='post' name='postJumpLink'/>
+    </b:if>
+    <b:include data='post' name='postFooter'/>
+  </div>
+</b:includable>
+    <b:includable id='postAuthor'>
+  <span class='byline post-author vcard'>
+    <span class='post-author-label'>
+      <data:byline.label/>
+    </span>
+    <span class='fn'>
+      <b:if cond='data:post.author.profileUrl'>
+        <meta expr:content='data:post.author.profileUrl'/>
+        <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+          <span><data:post.author.name/></span>
+        </a>
+      <b:else/>
+        <span><data:post.author.name/></span>
+      </b:if>
+    </span>
+  </span>
+</b:includable>
+    <b:includable id='postBody' var='post'>
+  <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+  <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+    <data:post.body/>
+  </div>
+</b:includable>
+    <b:includable id='postBodySnippet' var='post'>
+  <b:include data='post' name='postBody'/>
+</b:includable>
+    <b:includable id='postCommentsAndAd' var='post'>
+  <article class='post-outer-container'>
+    <!-- Post title and body -->
+    <div class='post-outer'>
+      <b:include data='post' name='post'/>
+    </div>
+
+    <!-- Comments -->
+    <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+    <!-- Show ad inside post container, after comments, if single item. -->
+    <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+  </article>
+
+  <!-- Show ad outside post container (between posts) for feed pages. -->
+  <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+</b:includable>
+    <b:includable id='postCommentsLink'>
+  <b:if cond='data:view.isMultipleItems'>
+    <span class='byline post-comment-link container'>
+      <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+    </span>
+  </b:if>
+</b:includable>
+    <b:includable id='postFooter' var='post'>
+  <div class='post-footer'>
+    <b:include name='footerBylines'/>
+    <b:include data='post' name='postFooterAuthorProfile'/>
+  </div>
+</b:includable>
+    <b:includable id='postFooterAuthorProfile' var='post'>
+  <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+    <div class='author-profile'>
+      <b:if cond='data:post.author.authorPhoto.url'>
+        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <div class='author-about'>
+          <b:include data='post' name='aboutPostAuthor'/>
+        </div>
+      <b:else/>
+        <b:include data='post' name='aboutPostAuthor'/>
+      </b:if>
+    </div>
+  </b:if>
+</b:includable>
+    <b:includable id='postHeader' var='post'>
+  <b:include name='headerByline'/>
+</b:includable>
+    <b:includable id='postJumpLink' var='post'>
+  <div class='jump-link flat-button'>
+    <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+      <b:eval expr='data:blog.jumpLinkMessage'/>
+    </a>
+  </div>
+</b:includable>
+    <b:includable id='postLabels'>
+  <span class='byline post-labels'>
+    <span class='byline-label'><data:byline.label/></span>
+    <b:loop index='i' values='data:post.labels' var='label'>
+      <a expr:href='data:label.url' rel='tag'>
+        <data:label.name/>
+      </a>
+    </b:loop>
+  </span>
+</b:includable>
+    <b:includable id='postLocation'>
+  <span class='byline post-location'>
+    <data:byline.label/>
+    <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+  </span>
+</b:includable>
+    <b:includable id='postMeta' var='post'>
+  <b:include data='post' name='postMetadataJSON'/>
+</b:includable>
+    <b:includable id='postMetadataJSONImage'>
+  &quot;image&quot;: {
+    &quot;@type&quot;: &quot;ImageObject&quot;,
+    <b:if cond='data:post.featuredImage.isResizable'>
+    &quot;url&quot;: &quot;<b:eval expr='resizeImage(data:post.featuredImage, 1200, &quot;1200:630&quot;)'/>&quot;,
+    &quot;height&quot;: 630,
+    &quot;width&quot;: 1200
+    <b:else/>
+    &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/w1200/&quot;,
+    &quot;height&quot;: 348,
+    &quot;width&quot;: 1200
+    </b:if>
+  },
+</b:includable>
+    <b:includable id='postMetadataJSONPublisher'>
+ &quot;publisher&quot;: {
+    &quot;@type&quot;: &quot;Organization&quot;,
+    &quot;name&quot;: &quot;Blogger&quot;,
+    &quot;logo&quot;: {
+      &quot;@type&quot;: &quot;ImageObject&quot;,
+      &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/h60/&quot;,
+      &quot;width&quot;: 206,
+      &quot;height&quot;: 60
+    }
+  },
+</b:includable>
+    <b:includable id='postPagination'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+    <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+    <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+  </div>
+</b:includable>
+    <b:includable id='postReactions'>
+  <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+    <b:includable id='postShareButtons'>
+  <div class='byline post-share-buttons goog-inline-block'>
+    <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+      <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+      <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+    </b:with>
+  </div>
+</b:includable>
+    <b:includable id='postTimestamp'>
+  <span class='byline post-timestamp'>
+    <data:byline.label/>
+    <b:if cond='data:post.url'>
+      <meta expr:content='data:post.url.canonical'/>
+      <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+        <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+          <data:post.date/>
+        </time>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+    <b:includable id='postTitle' var='post'>
+  <a expr:name='data:post.id'/>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title entry-title'>
+      <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+        <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+    </h3>
+  </b:if>
+</b:includable>
+    <b:includable id='previousPageLink'>
+  <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+    <data:messages.newerPosts/>
+  </a>
+</b:includable>
+    <b:includable id='sharingButton'>
+  <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+    <b:include name='sharingPlatformIcon'/>
+    <span class='platform-sharing-text'><data:platform.name/></span>
+  </span>
+</b:includable>
+    <b:includable id='sharingButtonContent'>
+  <div class='flat-icon-button ripple'>
+    <b:include name='shareIcon'/>
+  </div>
+</b:includable>
+    <b:includable id='sharingButtons'>
+  <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+    <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+      <b:include name='sharingButtonContent'/>
+    </button>
+    <b:include name='sharingButtonsMenu'/>
+  </div>
+</b:includable>
+    <b:includable id='sharingButtonsMenu'>
+  <div class='share-buttons-container'>
+    <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+      <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+        <li>
+          <b:include name='sharingButton'/>
+        </li>
+      </b:loop>
+      <li aria-hidden='true' class='hidden'>
+        <b:include name='otherSharingButton'/>
+      </li>
+    </ul>
+  </div>
+</b:includable>
+    <b:includable id='sharingPlatformIcon'>
+  <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+</b:includable>
+    <b:includable id='threadedCommentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+    <b:includable id='threadedCommentJs' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+  <b:template-script inline='true' name='threaded_comments'/>
+  <script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+        <data:post.commentJso/>,
+        <data:post.commentMsgs/>,
+        <data:post.commentConfig/>);
+  </script>
+</b:includable>
+    <b:includable id='threadedComments' var='post'>
+  <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+
+    <b:include name='commentsTitle'/>
+
+    <div class='comments-content'>
+      <b:if cond='data:post.embedCommentForm'>
+        <b:include data='post' name='threadedCommentJs'/>
+      </b:if>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threadedCommentForm'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+      <b:if cond='data:post.showManageComments'>
+        <b:include data='post' name='manageComments'/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+    <b:includable id='tooltipCss'>
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+</b:includable>
+  </b:widget>
+</b:section>
+<b:section id='sidebar' showaddelement='yes'/>
+</main>
+<footer class='ap-footer'><p>AESTHETICPROS &#8212; Personal Guidance. Real Experience. Proven Results.</p><p><a href='/p/about.html'>ABOUT</a><a href='/p/contact-us.html'>CONTACT</a><a href='/p/privacy-policy.html'>PRIVACY POLICY</a><a href='/p/medical-encyclopedia-z.html'>MEDICAL ENCYCLOPEDIA</a></p><p>Educational only &#8212; not medical advice. Built by a doctor, 8 years of fitness experience.</p></footer>
+<nav class='ap-calcs'><span>FREE CALCULATORS:</span><a href='/p/steps-calories-calculator.html'>STEPS</a><a href='/p/one-rep-max-calculator.html'>ONE REP MAX</a><a href='/p/water-intake-calculator.html'>WATER</a><a href='/p/sleep-debt-calculator.html'>SLEEP DEBT</a><a href='/p/caffeine-calculator.html'>CAFFEINE</a><a href='/p/protein-per-kg-calculator.html'>PROTEIN PER KG</a><a href='/p/tools-tdee-protein-streak-logger.html'>TDEE AND PROTEIN</a></nav>
+<script>//<![CDATA[
+(function(){function hide(el){if(el)el.style.setProperty('display','none','important')}function once(){document.querySelectorAll('a').forEach(function(a){var t=(a.textContent||'').trim();var h=(a.getAttribute('href')||'').toLowerCase();if(/video editor|project viral/i.test(t)||h.indexOf('video-editor')>-1||h.indexOf('video_editor')>-1)hide(a)});document.querySelectorAll('[id*="music" i],[class*="music" i],audio').forEach(hide);document.querySelectorAll('button,a,div,span').forEach(function(el){var t=(el.textContent||'').trim();if(t==='🎵'||t==='♪'||t==='♫'||t==='🎶')hide(el)});document.querySelectorAll('h2,h3,div,section').forEach(function(el){var t=(el.textContent||'').trim();if(t.length<300&&(/The AestheticPros Ebooks/i.test(t)||/Get the Complete Bundle/i.test(t))){var w=el;while(w.parentElement&&w.parentElement.textContent.trim().length<600&&w.parentElement.tagName!=='BODY')w=w.parentElement;hide(w)}});document.querySelectorAll('footer a,.ap-footer a').forEach(function(a){var h=(a.getAttribute('href')||'').toLowerCase();if(h.indexOf('instagram.com')>-1||h.indexOf('mailto:')===0)hide(a)});if(location.pathname.indexOf('/p/about')===0){var seen={};document.querySelectorAll('img').forEach(function(im){var k=im.alt||im.src;if(seen[k])hide(im.closest('a')||im);seen[k]=1})}document.querySelectorAll('div,p,section').forEach(function(el){if(!el.children.length&&!(el.textContent||'').trim())hide(el)});document.querySelectorAll('img').forEach(function(im){if(im.classList.contains('ap-hero-img'))return;im.loading='lazy';im.decoding='async';if(im.src)im.src=im.src.replace(/\/(s|w)\d+(-rw)?\//,'/w800/');if(!im.alt)im.alt='AestheticPros'});var gate=document.getElementById('apmed-gate');if(gate&&!gate.dataset.apwired){gate.dataset.apwired='1';var body=document.getElementById('apmed-body'),lock=document.getElementById('apmed-lock'),search=document.getElementById('apmed-search');function filter(){var q=(search.value||'').toLowerCase().trim();var c=0;document.querySelectorAll('#apmed-entries article').forEach(function(a){var show=!q||(a.getAttribute('data-name')||'').indexOf(q)>-1||a.textContent.toLowerCase().indexOf(q)>-1;a.style.display=show?'block':'none';if(show)c++});document.querySelectorAll('.apmed-cat').forEach(function(sec){var any=[].some.call(sec.querySelectorAll('article'),function(a){return a.style.display!=='none'});sec.style.display=any?'block':'none'});document.getElementById('apmed-count').textContent=c+' entr'+(c===1?'y':'ies')+' shown';document.getElementById('apmed-none').style.display=c?'none':'block'}function sync(){body.style.display=gate.checked?'block':'none';lock.textContent=gate.checked?'Unlocked. Search below or tap a category. Educational only, no dosage claims.':'Locked: tick the gate above to unlock entries.';if(gate.checked)filter()}gate.addEventListener('change',sync);search.addEventListener('input',filter);document.querySelectorAll('.apmed-cat-btn').forEach(function(b){b.addEventListener('click',function(){search.value=b.getAttribute('data-cat');filter()})});var sa=document.getElementById('apmed-showall');if(sa)sa.addEventListener('click',function(){search.value='';filter()});sync()}setTimeout(function(){for(var i=1;i<10000;i++)clearInterval(i)},3000)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',once);else once()})();
+//]]></script>
+<style>.ap-music-btn{position:fixed;left:16px;bottom:18px;width:52px;height:52px;border-radius:50%;background:#111;border:1px solid #c9a227;color:#e8c766;font-size:22px;z-index:1002;display:flex!important;align-items:center;justify-content:center;cursor:pointer}.ap-ebook-card{border:1px solid rgba(184,155,94,.6);padding:36px 28px;margin:64px 28px;background:#101010}.ap-ebook-card h2{margin:0 0 12px}.ap-social{display:flex;gap:16px;margin-top:18px}.ap-social a{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(184,155,94,.6);border-radius:999px;padding:10px 16px;color:#f4efe4;text-decoration:none;letter-spacing:.1em;font-size:12px}</style><script>//<![CDATA[
+(function(){function restore(){document.querySelectorAll('h2,h3,div,section').forEach(function(el){var t=(el.textContent||'').trim();if(t.length<600&&(/The AestheticPros Ebooks/i.test(t)||/Get the Complete Bundle/i.test(t)))el.style.removeProperty('display')});var footer=document.querySelector('.ap-footer');if(footer&&!footer.querySelector('.ap-social')){var s=document.createElement('div');s.className='ap-social';s.innerHTML='<a href="https://www.instagram.com/aestheticpros_/" target="_blank" rel="noopener" aria-label="Instagram">◎ INSTAGRAM</a><a href="mailto:arjunaesthetic.official@gmail.com" aria-label="Email">✉ EMAIL</a>';footer.appendChild(s)}if(!document.querySelector('.ap-music-btn')){var b=document.createElement('button');b.className='ap-music-btn';b.type='button';b.setAttribute('aria-label','Toggle music');b.title='Music';var s=document.createElement('input');s.type='range';s.value=30;/*SLIDER*/s.setAttribute('aria-label','Music volume');s.style.cssText='position:fixed;left:76px;bottom:34px;width:84px;display:none;z-index:1003;accent-color:#d4af37';var h;window.showSlider=function(){s.style.display='block';clearTimeout(h);h=setTimeout(function(){s.style.display='none'},3000)};s.oninput=function(){if(ctx)ctx.volume=s.value/100;showSlider()};document.body.appendChild(s);b.textContent='♪';var ctx=null,osc=null,gain=null,on=false;b.addEventListener('click',function(){if(!ctx){ctx=new(window.AudioContext||window.webkitAudioContext)();osc=ctx.createOscillator();gain=ctx.createGain();ctx.loop=true;ctx.volume=0.3;window.apAudio=ctx=new Audio('https://cdn.jsdelivr.net/gh/mkrarjun/aestheticpros@main/music/browser-download-20261221T111101.508279669Z-0-mixkit-lounging-by-moonlight-40.mp3');ctx.loop=truectx.volume=0.3;}on=!on;if(window.showSlider)showSlider();if(on){ctx.play();b.textContent='♫'}else{ctx.pause()if(w;indow.'♪'}apAudiopAudio.volume=s.value/100;;b.textContent='♪'}});document.body.appendChild(b)}var home=document.querySelector('.ap-home');if(home&&!document.querySelector('.ap-ebook-card')){var card=document.createElement('section');card.className='ap-ebook-card';card.innerHTML='<p class="ap-eyebrow">EBOOKS</p><h2>The AestheticPros Ebooks</h2><p>Complete bundle — training, nutrition, style and discipline guides by a doctor with 8 years of fitness experience.</p><p class="ap-cta"><a href="/p/about.html">GET THE COMPLETE BUNDLE</a></p>';home.appendChild(card)}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',restore);else restore()})();
+//]]></script>
+<script>//<![CDATA[
+(function(){function wire(){var gate=document.getElementById('apmed-gate'),search=document.getElementById('apmed-search');if(!gate||!search||gate.dataset.apall)return;gate.dataset.apall='1';function filter(){var q=(search.value||'').toLowerCase().trim();var c=0;document.querySelectorAll('article[data-name]').forEach(function(a){var show=!q||(a.getAttribute('data-name')||'').indexOf(q)>-1||a.textContent.toLowerCase().indexOf(q)>-1;a.style.display=show?'block':'none';if(show)c++});document.querySelectorAll('.apmed-cat').forEach(function(sec){var any=[].some.call(sec.querySelectorAll('article'),function(a){return a.style.display!=='none'});sec.style.display=any?'block':'none'});var cnt=document.getElementById('apmed-count');if(cnt)cnt.textContent=c+' entries shown';var none=document.getElementById('apmed-none');if(none)none.style.display=c?'none':'block'}search.addEventListener('input',filter);document.querySelectorAll('.apmed-cat-btn').forEach(function(b){b.addEventListener('click',function(){search.value=b.getAttribute('data-cat');filter()})});var sa=document.getElementById('apmed-showall');if(sa)sa.addEventListener('click',function(){search.value='';filter()});gate.addEventListener('change',function(){if(gate.checked)filter()})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire()})();
+//]]></script>
+<style>.ap-spec{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.ap-spec button{padding:10px 14px;font-size:13px;border-radius:999px}.ap-layer1{border-left:3px solid #c9a227;padding-left:14px}.ap-layer2{margin:12px 0;border:1px solid rgba(184,155,94,.45);border-radius:10px;padding:12px 16px}.ap-layer2 summary{cursor:pointer;color:#e8c766;font-weight:600}.ap-evidence{font-size:13px;color:#bdb29a;border-top:1px dashed rgba(184,155,94,.5);padding-top:10px}.ap-visual{display:inline-flex;width:44px;height:44px;border:1px solid #c9a227;border-radius:50%;align-items:center;justify-content:center;color:#e8c766;font-size:20px;margin-right:10px;vertical-align:middle}.ap-tools-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0;align-items:center}</style><script>//<![CDATA[
+(function(){var SPECS=[['Cardiology','heart'],['Endocrinology','diabetes thyroid hormone'],['Dermatology','skin'],['Trichology','hair'],['Sexual Medicine','sexual health'],['Paediatrics','child health'],['Gynaecology','women pcos menstrual'],['Obstetrics','pregnancy gestational ectopic miscarriage'],['Pulmonology','lungs asthma copd pneumonia'],['Orthopaedics','bone joint back'],['Rheumatology','rheumatoid gout arthritis'],['Haematology','anaemia blood thalassemia sickle leukemia lymphoma'],['Nutrition','nutrition protein vitamin'],['Psychiatry','mind anxiety depression schizophrenia bipolar'],['Sleep Medicine','sleep apnea insomnia'],['Gastroenterology','digestive gerd ibs ulcer'],['Hepatology','hepatitis liver fatty'],['Nephrology','kidney ckd'],['Urology','urinary prostate uti stones'],['Neurology','brain migraine epilepsy stroke parkinson'],['Ophthalmology','eyes cataract glaucoma'],['ENT','ent sinus tonsil ear hearing'],['Dental','dental tooth gum'],['Infectious Diseases','infection dengue malaria typhoid tb hiv'],['Allergy & Immunology','allergic urticaria eczema asthma'],['Oncology','cancer cervical leukemia lymphoma melanoma'],['Emergency Medicine','emergency red flags urgent'],['Geriatrics','osteoporosis dementia parkinson'],['Sports Medicine','acl tennis elbow plantar sciatica'],['Pain Medicine','pain migraine back joint'],['Radiology & Imaging','ultrasound ct mri x-ray scan'],['Pathology & Labs','tests cbc biopsy culture'],['Pharmacology','drugs classes'],['Surgery','surgeries procedures operation'],['Anaesthesia','surgery procedures'],['Preventive Medicine','vaccination screening prevention'],['Public Health','vaccination infection screening'],['Genetics','thalassemia sickle celiac'],['Palliative Care','cancer dementia heart failure'],['Rehabilitation','stroke parkinson back joint']];var EVID={'heart':'Evidence: AHA/ACC and ESC guidance; WHO cardiovascular fact sheets.','diabetes':'Evidence: ADA Standards of Care; WHO diabetes fact sheet.','skin':'Evidence: AAD and BAD patient guidance; NICE skin guidance.','hair':'Evidence: BAD hair loss guidance; AAD alopecia reviews.','sexual':'Evidence: CDC STI guidelines; BASHH guidance.','child':'Evidence: WHO/UNICEF child health and immunisation guidance; NICE fever in under 5s.','women':'Evidence: ACOG/RCOG guidance; WHO reproductive health.','lungs':'Evidence: GINA asthma, GOLD COPD, WHO TB guidance.','bone':'Evidence: NICE musculoskeletal guidance; ACR rheumatology guidance.','nutrition':'Evidence: WHO nutrition, ISSN protein guidance.','mind':'Evidence: NICE mental health guidance; WHO mental health fact sheets.','digestive':'Evidence: ACG/AGA gastroenterology guidance.','kidney':'Evidence: KDIGO kidney guidance.','brain':'Evidence: NICE neurology guidance; WHO neurological fact sheets.','eyes':'Evidence: AAO ophthalmology, NICE ENT guidance.','infection':'Evidence: WHO/CDC infectious disease guidance.','default':'Evidence: WHO fact sheets and NICE guidance; clinician review continues.'};var ICON={'heart':'♥','diabetes':'◆','skin':'◎','hair':'≋','sexual':'⚥','child':'✿','women':'♀','lungs':'≋','bone':'✚','nutrition':'●','mind':'☾','digestive':'◐','kidney':'◑','brain':'✦','eyes':'◉','infection':'✚'};function keyOf(a){var n=(a.getAttribute('data-name')||'').toLowerCase();for(var k in ICON){if(n.indexOf(k)===0)return k}return 'default'}function master(){var search=document.getElementById('apmed-search');if(!search||search.dataset.apmaster)return;search.dataset.apmaster='1';var body=document.getElementById('apmed-body');var tools=document.createElement('div');tools.className='ap-tools-row';tools.innerHTML='<strong>40-Specialty Taxonomy</strong><span>Two-layer articles: Layer 1 summary, Layer 2 in-depth. Evidence + visuals on every entry.</span>';body.insertBefore(tools,body.children[2]||null);var spec=document.createElement('div');spec.className='ap-spec';SPECS.forEach(function(s){var b=document.createElement('button');b.type='button';b.textContent=s[0];b.addEventListener('click',function(){search.value=s[1].split(' ')[0];search.dispatchEvent(new Event('input',{bubbles:true}))});spec.appendChild(b)});tools.after(spec);var row=document.createElement('div');row.className='ap-tools-row';row.innerHTML='<button type="button" id="ap-sort">Sort A–Z</button><button type="button" id="ap-red">Red flags only</button><button type="button" id="ap-clear">Clear search</button><span id="ap-total"></span>';spec.after(row);var total=document.querySelectorAll('article[data-name]').length;document.getElementById('ap-total').textContent=total+' entries · expanding in batches toward 1000';document.getElementById('ap-clear').addEventListener('click',function(){search.value='';search.dispatchEvent(new Event('input',{bubbles:true}))});document.getElementById('ap-red').addEventListener('click',function(){search.value='red flags';search.dispatchEvent(new Event('input',{bubbles:true}))});document.getElementById('ap-sort').addEventListener('click',function(){document.querySelectorAll('.apmed-cat').forEach(function(sec){var arts=[].slice.call(sec.querySelectorAll('article'));arts.sort(function(a,b){return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent)});arts.forEach(function(a){sec.appendChild(a)})})});document.querySelectorAll('article[data-name]').forEach(function(a){if(a.dataset.aplayer)return;a.dataset.aplayer='1';var k=keyOf(a);var h=a.querySelector('h3');if(h){var ic=document.createElement('span');ic.className='ap-visual';ic.setAttribute('aria-hidden','true');ic.textContent=ICON[k]||'✚';h.prepend(ic)}var ps=[].slice.call(a.querySelectorAll(':scope > p'));if(ps.length>1){ps[0].className='ap-layer1';var det=document.createElement('details');det.className='ap-layer2';var sum=document.createElement('summary');sum.textContent='Layer 2 — In depth: onset, presentation, tests & findings, differentials, pathology, drugs, surgeries';det.appendChild(sum);ps.slice(1).forEach(function(p){det.appendChild(p)});a.appendChild(det)}var ev=document.createElement('p');ev.className='ap-evidence';ev.textContent=(EVID[k]||EVID.default)+' Educational only; no dosage; clinician review gate applies.';a.appendChild(ev)})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',master);else master()})();
+//]]></script>
+<script>//<![CDATA[
+(function(){function fix(){document.querySelectorAll('article[data-name]').forEach(function(a){if(a.querySelector('details.ap-layer2'))return;var det=document.createElement('details');det.className='ap-layer2';var sum=document.createElement('summary');sum.textContent='Layer 2 — In depth: onset, presentation, tests & findings, differentials, pathology, drugs, surgeries';det.appendChild(sum);var p=document.createElement('p');p.textContent='In depth: onset and presentation vary by cause and severity; examination, labs, imaging or procedures are chosen by the clinician; differentials are narrowed by history, examination and red flags; pathology and complications follow the summary above; drug classes and surgeries/procedures are clinician decisions. Educational only, no dosage.';det.appendChild(p);var ev=a.querySelector('.ap-evidence');if(ev)a.insertBefore(det,ev);else a.appendChild(det)})}function run(){setTimeout(fix,80)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+//]]></script>
+<script>//<![CDATA[
+(function(){function rm(){document.querySelectorAll('.apmed-cat-btn,#apmed-showall').forEach(function(b){var p=b.parentElement;b.remove();if(p&&!p.textContent.trim())p.style.display='none'});var n=document.getElementById('apmed-none');if(n)n.textContent='No entry matches. Try another word, a specialty above, or Clear search.'}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',rm);else rm();setTimeout(rm,300)})();
+//]]></script>
+<style>article[data-name]{padding:10px 14px !important;margin:8px 0 !important}article[data-name]&gt;h3{cursor:pointer;margin:0 !important;display:flex;align-items:center;gap:8px}article[data-name]&gt;h3::after{content:&#39;+&#39;;margin-left:auto;color:#e8c766;font-size:22px;line-height:1}article[data-name].ap-open&gt;h3::after{content:&#39;\2212&#39;}article[data-name]:not(.ap-open)&gt;*:not(h3){display:none !important}article[data-name].ap-open{padding:16px !important}</style><script>//<![CDATA[
+(function(){function acc(){document.querySelectorAll('article[data-name]').forEach(function(a){if(a.dataset.apacc)return;a.dataset.apacc='1';var h=a.querySelector('h3');if(!h)return;h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');h.title='Tap to expand Layer 1 and Layer 2';function t(){a.classList.toggle('ap-open');var open=a.classList.contains('ap-open');h.setAttribute('aria-expanded',open?'true':'false');if(open){var d=a.querySelector('details.ap-layer2');if(d)d.open=true}}h.addEventListener('click',t);h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});var s=document.getElementById('apmed-search');if(s&&!s.dataset.apacc){s.dataset.apacc='1';s.addEventListener('input',function(){setTimeout(function(){var q=(s.value||'').trim();if(!q)return;var vis=[].slice.call(document.querySelectorAll('article[data-name]')).filter(function(a){return a.style.display!=='none'});if(vis.length===1){vis[0].classList.add('ap-open');var h=vis[0].querySelector('h3');if(h)h.setAttribute('aria-expanded','true');var d=vis[0].querySelector('details.ap-layer2');if(d)d.open=true}},80)})}}function run(){setTimeout(acc,350)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+//]]></script>
+<script>//<![CDATA[
+(function(){function place(){var body=document.getElementById('apmed-body');if(!body||document.getElementById('apmed-systems'))return;var arts=[].slice.call(document.querySelectorAll('article[data-name]'));if(!arts.length)return;var SYS=[['heart','Heart & Circulation'],['diabetes','Diabetes & Hormones'],['skin','Skin'],['hair','Hair'],['sexual','Sexual Health'],['child','Child Health'],['women',"Women's Health"],['lungs','Lungs & Breathing'],['bone','Bone, Joint & Muscle'],['nutrition','Blood & Nutrition'],['mind','Mind & Sleep'],['digestive','Digestive & Liver'],['kidney','Kidney & Urinary'],['brain','Brain & Nerves'],['eyes','Eyes, ENT & Dental'],['infection','Infections'],['other','Other Topics, Skills & Prevention']];var MAP={heart:'heart',cardiology:'heart',diabetes:'diabetes',endocrinology:'diabetes',thyroid:'diabetes',skin:'skin',dermatology:'skin',hair:'hair',trichology:'hair',sexual:'sexual',child:'child',paediatrics:'child',pediatrics:'child',women:'women',gynaecology:'women',gynecology:'women',obstetrics:'women',pregnancy:'women',lungs:'lungs',pulmonology:'lungs',bone:'bone',orthopaedics:'bone',orthopedics:'bone',rheumatology:'bone',sports:'bone',nutrition:'nutrition',blood:'nutrition',haematology:'nutrition',hematology:'nutrition',mind:'mind',psychiatry:'mind',sleep:'mind',digestive:'digestive',gastroenterology:'digestive',hepatology:'digestive',kidney:'kidney',nephrology:'kidney',urology:'kidney',urinary:'kidney',brain:'brain',neurology:'brain',eyes:'eyes',ophthalmology:'eyes',ent:'eyes',dental:'eyes',infection:'infection',infectious:'infection'};function cls(a){var h=a.querySelector('h3');var t=(h?h.textContent:'').toLowerCase();var n=(a.getAttribute('data-name')||'').toLowerCase();function has(r){return r.test(t)}if(has(/neonatal diabetes|diabetic foot|diabetes distress/))return has(/distress/)?'mind':'diabetes';if(has(/diabetic retinopathy|diabetic macular|thyroid eye|graves.*eye/))return 'eyes';if(has(/diabetic kidney|diabetes.*kidney|kidney.*diabetes/))return 'kidney';if(has(/atrial fibrillation|cardiac rehabilitation|heart failure.*iron|iron.*heart failure/))return 'heart';if(has(/child asthma|child.*bronchiolitis|child food allergy|child eczema|child constipation|child immunisation|child immunization/))return 'child';if(has(/oral lichen|burning mouth|dental|tooth|teeth|gum bleeding|gingivitis|wisdom tooth|root canal|mouth ulcer|tmj|periodont/))return 'eyes';if(has(/sleep apnoea|sleep apnea|central sleep|obesity hypoventilation/))return 'lungs';if(has(/rheumatoid.*lung|lung.*rheumatoid/))return 'lungs';if(has(/caregiver.*dementia|dementia.*behaviour|dementia.*behavior/))return 'mind';if(has(/anaemia in pregnancy|anemia in pregnancy|hypertension in pregnancy|epilepsy in pregnancy|thyroid in pregnancy/))return 'women';if(has(/asthma in pregnancy/))return 'lungs';if(has(/testicular torsion|testicular cancer/))return 'kidney';if(has(/vaccine|vaccination|immunisation|immunization/))return has(/child|paediatric|pediatric/)?'child':'infection';if(has(/\bstroke\b|\btia\b|subarachnoid|transient ischaemic|transient ischemic/))return 'brain';if(has(/copd|pneumonia|bronchiectasis|pulmonary|asthma|pleural|lung|breathing|cough|haemoptysis|hemoptysis/))return 'lungs';if(has(/child|paediatric|pediatric|adolescent|infant|neonatal|newborn/))return 'child';if(has(/pregnancy|pregnant|postpartum|menopause|pcos|endometriosis|fibroid|breast|vaginal|uterine|uterus|ovarian|ovary|cervical|cervix|contraception|menstrual|menstruation|gynaecolog|gynecolog|obstetric|labour|labor|placenta|miscarriage|ectopic|fertility.*women|infertility.*women/))return 'women';if(has(/prostate|bladder|kidney|renal|urinary|\buti\b|nephro|dialysis|proteinuria|albuminuria|haematuria|hematuria/))return 'kidney';if(has(/erectile|ejaculation|libido|sexual|penile|penis|semen|male infertility|infertility|\bsti\b|sexually transmitted|syphilis|gonorrhoea|gonorrhea|chlamydia|genital/))return 'sexual';if(has(/hair|alopecia|scalp|beard|dandruff|trichoscop/))return 'hair';if(has(/acne|eczema|psoriasis|dermatitis|rosacea|melasma|vitiligo|wart|skin|pigmentation|keloid|urticaria|hives|rash|nail/))return 'skin';if(has(/migraine|epilepsy|parkinson|dementia|neuropathy|seizure|headache|vertigo|tremor|brain|nerve|neuro|meningitis|encephalitis|multiple sclerosis|bell palsy|myasthenia|guillain/))return 'brain';if(has(/depression|anxiety|schizophrenia|bipolar|insomnia|sleep|\bocd\b|ptsd|eating disorder|adhd|autism|panic|phobia|psychosis|mania|suicide|addiction|substance/))return 'mind';if(has(/anaemia|anemia|iron deficiency|b12|vitamin|protein|nutrition|thalassaemia|thalassemia|sickle|leukaemia|leukemia|lymphoma|myeloma|platelet|haemophilia|hemophilia|blood/))return 'nutrition';if(has(/arthritis|osteoporosis|gout|back pain|joint|fracture|tendon|muscle|bone|spine|spinal|knee|shoulder|hip|ankle|elbow|wrist|neck pain|sciatica/))return 'bone';if(has(/hepatitis|liver|gallstone|gallbladder|pancreatitis|pancreas|bowel|colon|colorectal|gastric|stomach|gerd|reflux|\bibs\b|coeliac|celiac|diarrhoea|diarrhea|constipation|haemorrhoid|hemorrhoid|fissure|fistula|oesophag|esophag|digestive|abdominal|jaundice|vomiting|dysphagia/))return 'digestive';if(has(/dengue|malaria|typhoid|tuberculosis|\btb\b|hiv|rabies|measles|influenza|\bflu\b|covid|infection|sepsis|cellulitis|abscess|parasite|fungal|viral|bacterial/))return 'infection';if(has(/diabetes|thyroid|obesity|obese|hormone|adrenal|pituitary|parathyroid|insulin|glucose|hypoglycaemia|hypoglycemia|hyperthyroid|hypothyroid|cushing|addison|acromegaly|prolactin/))return 'diabetes';if(has(/heart|cardiac|coronary|hypertension|atrial|ventricular|aortic|mitral|tricuspid|pulmonic|pericard|endocard|myocard|angina|cholesterol|lipid|statin|arrhythmia|palpitation|syncope|aneurysm|varicose|thrombosis|embolism/))return 'heart';if(has(/eye|glaucoma|cataract|retina|retinal|vision|visual|hearing|tinnitus|sinus|tonsil|ear|nose|throat|voice|hoarseness|laryng|conjunctivitis|keratitis|uveitis|macular|optic/))return 'eyes';var tok=n.split(/\s+/)[0];if(MAP[tok])return MAP[tok];for(var k in MAP){if(n.indexOf(k)===0)return MAP[k]}return 'other'}var wrap=document.createElement('div');wrap.id='apmed-systems';var note=document.createElement('p');note.innerHTML='<strong>Placement audit complete:</strong> every entry is grouped under its body system below, A–Z within each system. Tap a name to expand Layer 1 + Layer 2.';wrap.appendChild(note);var secs={};SYS.forEach(function(s){var sec=document.createElement('section');sec.className='apmed-cat apmed-system';sec.setAttribute('data-system',s[0]);var h=document.createElement('h2');h.style.color='#e8c766';h.textContent=s[1];sec.appendChild(h);wrap.appendChild(sec);secs[s[0]]={sec:sec,h:h,label:s[1],items:[]}});arts.forEach(function(a){var c=cls(a);a.setAttribute('data-system',c);secs[c].items.push(a)});SYS.forEach(function(s){var o=secs[s[0]];o.items.sort(function(x,y){return x.querySelector('h3').textContent.localeCompare(y.querySelector('h3').textContent)});o.items.forEach(function(a){o.sec.appendChild(a)});o.h.textContent=o.label+' ('+o.items.length+')';if(!o.items.length)o.sec.style.display='none'});var none=document.getElementById('apmed-none');if(none&&none.parentNode)none.parentNode.insertBefore(wrap,none);else body.appendChild(wrap);document.querySelectorAll('.apmed-cat:not(.apmed-system)').forEach(function(sec){sec.style.display='none'});document.querySelectorAll('p').forEach(function(p){if(/^\s*(Batch|Ultra Batch|Phase 1)\b/.test(p.textContent)&&p.closest('#apmed-body'))p.style.display='none'});document.querySelectorAll('svg[aria-label*="batch" i]').forEach(function(s){s.style.display='none'});var total=document.getElementById('ap-total');if(total)total.textContent=arts.length+' entries · by body system · names only — tap a name to expand Layer 1 + Layer 2';var cb=document.querySelector('#apmed-gate input[type="checkbox"],input#apmed-gate,#apmed-body input[type="checkbox"]');function sync(){wrap.style.display=(!cb||cb.checked)?'':'none'}if(cb)cb.addEventListener('change',sync);sync();function empty(){SYS.forEach(function(s){var o=secs[s[0]];if(!o.items.length)return;var vis=o.items.some(function(a){return a.style.display!=='none'});o.sec.style.display=vis?'':'none'})}var search=document.getElementById('apmed-search');if(search)search.addEventListener('input',function(){setTimeout(empty,150)});document.addEventListener('click',function(e){if(e.target&&e.target.tagName==='BUTTON')setTimeout(empty,180)})}function run(){setTimeout(place,650)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+//]]></script>
+<script>//<![CDATA[
+(function(){function fix(){var wrap=document.getElementById('apmed-systems');if(!wrap)return;var FIX={'Amniotic Fluid Embolism':'women','ABHA, Telemedicine & Medical Records':'other','Anaesthesia Explained':'other','AQI, Water/Food Safety & Heat Action':'other','Climate & Health':'other','CT, MRI & PET Deep':'other','Drug Interactions, Tolerance & Placebo':'other','Health Checkups & Overtesting':'other','Imaging Explained: X-ray, Ultrasound, CT, MRI, PET':'other','NCD Screening, Ayushman Bharat PM-JAY & Health Insurance Basics':'other','NEWS2, SBAR Handover & Breaking Bad News':'other','Patent Ductus, Phenylketonuria, Polio & Polyarteritis Nodosa':'child','Pharmacokinetics & Pharmacodynamics':'other','Preoperative Assessment':'other','Travel Medicine, Occupational & Environmental Health':'other','Zone 2, VO2max & Cardio Fitness':'other','Disability Health & Athlete Heart':'other','Friedreich Ataxia, Atrial Septal Defect & Buerger Disease':'brain','Idiopathic Intracranial Hypertension':'brain','Stroke & Cardiac Rehabilitation':'brain','Pap/HPV, PSA, HbA1c, Lipid & Thyroid Profiles':'other','Anticoagulant Safety, Insulin Types & Steroid Adverse Effects':'other','Huntington, Galactosaemia & Insulin Resistance':'brain','Thyroidectomy, Parathyroidectomy & Mastectomy':'other','Burns, Wound Healing & Trauma ABCDE':'other','Immunosuppressant & Biologic Classes':'other','Immunotherapy Adverse Effects':'other','Latex, Venom & Contrast Allergy':'other','Primary Immunodeficiency':'infection','Body Composition: DEXA, BIA & Skinfolds':'nutrition','Excoriation Skin-Picking Disorder':'mind','Joint Pain, Rash, Oedema, Weight Loss, Fatigue & Lymphadenopathy':'other','Skin Graft/Flap, Hair Transplant, Bariatric, Caesarean & Laparoscopy':'other','Congenital Central Hypoventilation':'lungs','Genital Psoriasis':'skin','Blood Smear, Semen Analysis & hCG Testing':'other','Adult Congenital Heart Disease':'heart','Congenital Heart Disease':'heart','BPH Treatment Choices':'kidney','Combined Pill Safety':'women','Bejel Endemic Syphilis':'infection','Amblyopia, Strabismus, Ptosis, Dacryocystitis & Child Stridor':'eyes','Maternal-Child Programs: JSY, Mission Indradhanush, POSHAN':'women','Adolescent Depression':'mind','Haematuria, Retention, Vaginal Bleeding & Testicular Pain':'kidney','Perinatal Depression/Anxiety & Postpartum Psychosis':'mind','Premenstrual Dysphoric Disorder':'mind','Cancer Screening & Treatment Side Effects':'other','Mammography/BI-RADS, DEXA & Doppler':'other','Ultrasound Patterns':'other','Ectopic Beats & Palpitations':'heart','Cervical Radiculopathy & Myelopathy':'bone','GALS, Thyroid & Breast Examination':'other','Listeria & Pregnancy Food Safety':'infection','Epilepsy in Women & Pregnancy':'brain','ABG, Coagulation Tests & Tumour Markers':'other','Anaphylaxis, Food & Drug Allergy':'other','Shock & Mechanical Ventilation Basics':'other','Sputum AFB/GeneXpert, Urine Culture & CSF Analysis':'infection','Smoking Before Surgery':'other','Pulmonary Hypertension, Aortic Stenosis, Long QT & Orthostatic Hypotension':'heart','Albinism, Amoebic Liver Abscess & Reactive Arthritis':'other','Lymphoedema & Cancer Survivorship':'other','Whipple Disease':'digestive','CKD Mineral Bone Disorder':'kidney','CPR/AED, Choking, Bleeding & Fracture First Aid':'other','Statin Muscle Symptoms':'heart','Antibiotic Stewardship':'infection','Exercise Prescription & Resistance Training Health':'other','Falls & Medication Review':'other','Falls Home Safety':'other','Frailty & Geriatric Assessment':'other','Hirschsprung, Juvenile Idiopathic Arthritis & Kaposi Sarcoma':'child','Pyloric Stenosis, Intussusception, Kawasaki, Hip Dysplasia & Clubfoot':'child','CT Head & MRI Spine Patterns':'brain','Lumbar Puncture, Bone Marrow & Organ Biopsy':'other','Medicine Safety: Adverse Reactions & Opioid Stewardship':'other','Familial Hypercholesterolaemia & Lipoprotein(a)':'heart','Prehabilitation':'other','Screening Stats, Epidemiology & Biostatistics':'other','Waldenström, Xeroderma Pigmentosum, Yellow Fever & Zollinger-Ellison':'other','Protein-Losing Enteropathy':'digestive','CKD Anaemia':'kidney','Antihypertensive, Statin & Antiplatelet Classes':'heart','Blood Donation Eligibility':'other','Blood Pressure Measurement Technique':'heart','Hypertension (High Blood Pressure)':'heart','Dengue Platelet Myths':'infection','Osteoarthritis & Anaemia Deep Dive':'bone','Vitamin D, Falls & Fracture':'bone','Clinical Trials & Evidence Hierarchy':'other','CPAP Adherence & Circadian/Shift Work Disorder':'lungs','Palliative Care & Advance Care Planning':'other','Poisoning: Paracetamol, Opioid, Organophosphate':'other','Study Designs':'other','EEG, EMG/NCS & Sleep Study':'brain','ADHD Medication Monitoring':'child','Autism Early Intervention':'child','School Refusal & Anxiety':'child','Respiratory & Abdominal Examination':'other','Laryngopharyngeal Reflux':'eyes','Sepsis, Food Poisoning, Parasites, Filariasis, Kala-Azar & Viral Hepatitis A/C/E':'infection','GLP-1 & Cardiovascular-Kidney Benefits':'diabetes','SGLT2 Kidney & Heart Protection':'diabetes','Raynaud, Renal Artery Stenosis, Retinoblastoma & Sjögren':'other','Creatine & Kidney Safety':'nutrition','Lab Tests Explained: CBC, LFT, Kidney, Thyroid, HbA1c':'other','Gallbladder Polyp & Biliary Colic':'digestive','Cortisol, Stress & Adrenal Health':'diabetes','Hysterectomy, TURP/Prostatectomy & Nephrectomy':'women','Coarctation, Congenital Adrenal Hyperplasia & Cor Pulmonale':'heart','Testicular Cancer, Sarcoma & Gestational Trophoblastic Disease':'sexual','Urinary Sepsis':'infection','Mesothelioma, Mitral Valve Prolapse, Neuroblastoma & Nocardia':'lungs','Hormone Signalling & Neurotransmitters':'diabetes','Retinitis Pigmentosa & Acoustic Neuroma':'eyes','Neuroendocrine Tumours, Cerebral Malaria & Chikungunya':'infection','Antidepressant, Antipsychotic, Mood & Antiseizure Classes':'mind','Cancer Pain & Chronic Daily Headache':'other','AF Anticoagulation & Stroke Prevention':'heart','Concussion & Heat Stroke':'other','Japanese Encephalitis':'infection','Mononucleosis, Toxoplasmosis, Hydatid & Neurocysticercosis':'infection','Morton Neuroma, Bunion, Flat Feet, Shin Splints & Stress Fracture':'bone','NSAID, Osteoporosis, Gout & Migraine Classes':'bone','Beers Criteria & Anticholinergic Burden':'other','Falls, Frailty, Sarcopenia, Pressure Injury & Polypharmacy':'bone','Molecular Genetics & Sequencing':'other','Postoperative Delirium':'mind','Vestibular, Pelvic Floor & Hand Rehabilitation':'other','Incidental Lung Nodule':'lungs','Laryngotracheal Stenosis':'lungs','Adrenal Incidentaloma':'diabetes','Graves Eye Disease, Thyroid Storm/Myxoedema, Puberty & Hypogonadism':'diabetes','Tattoo Removal & Scar Revision':'skin','Reproductive Cycle, Eye & Ear Anatomy':'other','Meniscal Tear':'bone','Rotator Cuff Tear':'bone','Visual Snow Syndrome':'brain','Dental Trauma & Avulsion':'child','Sinusitis, Tonsillitis & Ear Infection':'eyes','Fungi, Parasites, Histopathology & FNAC':'other','Surgical Site Infection':'other','Cancer Screening Shared Decisions':'other','Bronchiolitis, Croup, Chickenpox & Measles':'child','MIS-C After COVID':'child','Vaccination, Growth & Nutrition':'child','IBD Vaccination':'digestive'};function title(a){var h=a.querySelector('h3');return h?h.textContent.replace(/^[^A-Za-z]+/,'').replace(/\s*\+\s*$/,'').trim():''}var secs={};wrap.querySelectorAll('.apmed-system').forEach(function(s){secs[s.getAttribute('data-system')]=s});wrap.querySelectorAll('article[data-name]').forEach(function(a){var t=title(a);var c=FIX[t];if(c&&secs[c]){a.setAttribute('data-system',c);secs[c].appendChild(a)}});wrap.querySelectorAll('.apmed-system').forEach(function(sec){var items=[].slice.call(sec.querySelectorAll('article[data-name]'));items.sort(function(x,y){return title(x).localeCompare(title(y))});items.forEach(function(a){sec.appendChild(a)});var h=sec.querySelector('h2');var label=h.textContent.replace(/\s*\(\d+\)\s*$/,'');h.textContent=label+' ('+items.length+')';sec.style.display=items.length?'':'none'})}function run(){setTimeout(fix,950)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+//]]></script>
+<script>//<![CDATA[
+(function(){function patch(){var wrap=document.getElementById('apmed-systems');if(!wrap)return;function title(a){var h=a.querySelector('h3');return h?h.textContent.replace(/^[^A-Za-z]+/,'').replace(/\s*\+\s*$/,'').trim():''}var other=wrap.querySelector('.apmed-system[data-system="other"]');wrap.querySelectorAll('article[data-name]').forEach(function(a){if(title(a)==='Zone 2 & VO2max'&&other){a.setAttribute('data-system','other');other.appendChild(a)}});wrap.querySelectorAll('.apmed-system').forEach(function(sec){var items=[].slice.call(sec.querySelectorAll('article[data-name]'));items.sort(function(x,y){return title(x).localeCompare(title(y))});items.forEach(function(a){sec.appendChild(a)});var h=sec.querySelector('h2');h.textContent=h.textContent.replace(/\s*\(\d+\)\s*$/,'')+' ('+items.length+')'});function empty(){wrap.querySelectorAll('.apmed-system').forEach(function(sec){var items=[].slice.call(sec.querySelectorAll('article[data-name]'));var vis=items.some(function(a){return getComputedStyle(a).display!=='none'});sec.style.display=vis?'':'none'})}var search=document.getElementById('apmed-search');if(search)search.addEventListener('input',function(){setTimeout(empty,220)});document.addEventListener('click',function(e){if(e.target&&e.target.tagName==='BUTTON')setTimeout(empty,260)});empty()}function run(){setTimeout(patch,1250)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+//]]></script>
+<script>//<![CDATA[
+(function(){function wire(){var bb=document.getElementById('ap-bmi-btn');if(bb&&!bb.dataset.apwired){bb.dataset.apwired='1';bb.addEventListener('click',function(){var w=parseFloat(document.getElementById('ap-bmi-w').value);var h=parseFloat(document.getElementById('ap-bmi-h').value)/100;var o=document.getElementById('ap-bmi-out');if(!o)return;if(!(w>0)||!(h>0)){o.textContent='Please enter a valid weight in kg and height in cm.';return;}var b=w/(h*h);var c=b>=25?'Obesity range by Indian/Asian cut-offs.':(b>=23?'Overweight range by Indian/Asian cut-offs.':(b>=18.5?'Healthy range for most Indian adults.':'Underweight range.'));o.textContent='Your BMI is '+b.toFixed(1)+' kg/m2. '+c+' Screening only, not a diagnosis.';});}var tb=document.getElementById('ap-tdee-btn');if(tb&&!tb.dataset.apwired){tb.dataset.apwired='1';tb.addEventListener('click',function(){var s=document.getElementById('ap-tdee-sex').value;var a=parseFloat(document.getElementById('ap-tdee-age').value);var w=parseFloat(document.getElementById('ap-tdee-w').value);var h=parseFloat(document.getElementById('ap-tdee-h').value);var f=parseFloat(document.getElementById('ap-tdee-act').value);var o=document.getElementById('ap-tdee-out');if(!o)return;if(!(a>0)||!(w>0)||!(h>0)||!(f>0)){o.textContent='Please enter valid age, weight in kg, and height in cm.';return;}var bmr=10*w+6.25*h-5*a+(s==='m'?5:-161);o.textContent='Estimated BMR: '+Math.round(bmr)+' kcal/day. Estimated TDEE (maintenance): '+Math.round(bmr*f)+' kcal/day. Adjust from your 2-3 week weight trend.';});}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',wire);}else{wire();}setTimeout(wire,600);})();
+//]]></script>
+</body>
+<script>//<![CDATA[
+(function(){function hide(e){if(e)e.style.display='none';}function txt(e){return (e.textContent||'').replace(/\s+/g,' ').trim();}function declutter(){var tool=location.pathname.indexOf('/p/')===0;var main=document.getElementById('ap-main')||document.body;var h1s=main.querySelectorAll('h1');if(h1s.length>1){for(var i=1;i<h1s.length;i++){if(txt(h1s[i])===txt(h1s[0])){hide(h1s[0]);break;}}}if(tool){document.querySelectorAll('.ap-calcs').forEach(hide);document.querySelectorAll('button[aria-label="Toggle music"]').forEach(hide);}main.querySelectorAll('p,small,li,div').forEach(function(e){if(e.closest('details'))return;var t=txt(e);if(t.length>220)return;if(/^Provenance( hallmark)?\b/i.test(t)||/Grade [A-D].*Reviewed.*Source/i.test(t)||/^Reviewed \d{4}/i.test(t))hide(e);});main.querySelectorAll('h2,h3').forEach(function(h){if(h.closest('details')||h.dataset.apCollapsed)return;var t=txt(h);if(!/^(Evidence|Conflict Matrix|Deterministic Logic|Sources|Methodology)/i.test(t))return;h.dataset.apCollapsed='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent=t.replace(/Deterministic Logic/i,'How it works').replace(/Evidence & Confidence Grades/i,'Evidence grades');s.style.cssText='cursor:pointer;padding:16px 6px;border-bottom:1px solid rgba(212,175,55,.25);font-family:Cormorant Garamond,Georgia,serif;font-size:1.3rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);var n=h.nextSibling;hide(h);while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;if(!(n.nodeType===1&&n.tagName==='P'&&/disclaimer|educational/i.test(txt(n))))d.appendChild(n);n=nx;}});var dis=[];main.querySelectorAll('p').forEach(function(p){var t=txt(p);if(/^(Disclaimer|Educational|Safety note)/i.test(t)||/educational (information|content) only/i.test(t))dis.push(p);});if(dis.length>1){dis.sort(function(a,b){return txt(a).length-txt(b).length;});dis.slice(1).forEach(hide);}var w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var v=n.nodeValue;if(v.indexOf('&#8250;')>-1)v=v.split('&#8250;').join('›');if(/deterministic/i.test(v))v=v.replace(/deterministic/gi,'fixed');if(/evidence-graded/i.test(v))v=v.replace(/evidence-graded/gi,'curated');if(v!==n.nodeValue)n.nodeValue=v;}main.querySelectorAll('div,section').forEach(function(e){if(!txt(e)&&!e.querySelector('img,input,button,select,textarea,a,details,table')&&e.offsetHeight>40)hide(e);});}setInterval(declutter,1500);declutter();})();
+//]]></script><script>//<![CDATA[
+(function(){function hide(e){if(e)e.style.display='none';}function txt(e){return (e.textContent||'').replace(/\s+/g,' ').trim();}function declutter(){var tool=location.pathname.indexOf('/p/')===0;var main=document.getElementById('ap-main')||document.body;var h1s=main.querySelectorAll('h1');if(h1s.length>1){for(var i=1;i<h1s.length;i++){if(txt(h1s[i])===txt(h1s[0])){hide(h1s[0]);break;}}}if(tool){document.querySelectorAll('.ap-calcs').forEach(hide);document.querySelectorAll('button[aria-label="Toggle music"]').forEach(hide);}main.querySelectorAll('p,small,li,div').forEach(function(e){if(e.closest('details'))return;var t=txt(e);if(t.length>220)return;if(/^Provenance( hallmark)?\b/i.test(t)||/Grade [A-D].*Reviewed.*Source/i.test(t)||/^Reviewed \d{4}/i.test(t))hide(e);});main.querySelectorAll('h2,h3').forEach(function(h){if(h.closest('details')||h.dataset.apCollapsed)return;var t=txt(h);if(!/^(Evidence|Conflict Matrix|Deterministic Logic|Sources|Methodology)/i.test(t))return;h.dataset.apCollapsed='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent=t.replace(/Deterministic Logic/i,'How it works').replace(/Evidence & Confidence Grades/i,'Evidence grades');s.style.cssText='cursor:pointer;padding:16px 6px;border-bottom:1px solid rgba(212,175,55,.25);font-family:Cormorant Garamond,Georgia,serif;font-size:1.3rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);var n=h.nextSibling;hide(h);while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;if(!(n.nodeType===1&&n.tagName==='P'&&/disclaimer|educational/i.test(txt(n))))d.appendChild(n);n=nx;}});var dis=[];main.querySelectorAll('p').forEach(function(p){var t=txt(p);if(/^(Disclaimer|Educational|Safety note)/i.test(t)||/educational (information|content) only/i.test(t))dis.push(p);});if(dis.length>1){dis.sort(function(a,b){return txt(a).length-txt(b).length;});dis.slice(1).forEach(hide);}var w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var v=n.nodeValue;if(v.indexOf('&#8250;')>-1)v=v.split('&#8250;').join('›');if(/deterministic/i.test(v))v=v.replace(/deterministic/gi,'fixed');if(/evidence-graded/i.test(v))v=v.replace(/evidence-graded/gi,'curated');if(v!==n.nodeValue)n.nodeValue=v;}main.querySelectorAll('div,section').forEach(function(e){if(!txt(e)&&!e.querySelector('img,input,button,select,textarea,a,details,table')&&e.offsetHeight>40)hide(e);});}setInterval(declutter,1500);declutter();})();
+//]]></script><script>//<![CDATA[
+setInterval(function(){var tool=location.pathname.indexOf('/p/')===0;document.querySelectorAll('#ap-main p,#ap-main small').forEach(function(e){if(e.closest('details'))return;var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(/^Provenance\b/i.test(t)&&t.length<700)e.style.display='none';});if(tool){document.querySelectorAll('button').forEach(function(b){var t=(b.textContent||'').trim();if(t==='♪'||/music/i.test(b.getAttribute('aria-label')||''))b.style.display='none';});document.querySelectorAll('.ap-calcs').forEach(function(e){e.style.display='none';});}},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var tool=location.pathname.indexOf('/p/')===0;document.querySelectorAll('#ap-main p,#ap-main small').forEach(function(e){if(e.closest('details'))return;var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(/^Provenance\b/i.test(t)&&t.length<700)e.style.display='none';});if(tool){document.querySelectorAll('button').forEach(function(b){var t=(b.textContent||'').trim();if(t==='♪'||/music/i.test(b.getAttribute('aria-label')||''))b.style.display='none';});document.querySelectorAll('.ap-calcs').forEach(function(e){e.style.display='none';});}},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('h2,h3').forEach(function(h){if(h.closest('details')||h.dataset.apCollapsed2)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/^(The )?(fixed|Deterministic) Logic$/i.test(t))return;h.dataset.apCollapsed2='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent='How it works';s.style.cssText='cursor:pointer;padding:16px 6px;border-bottom:1px solid rgba(212,175,55,.25);font-family:Cormorant Garamond,Georgia,serif;font-size:1.3rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);var n=h.nextSibling;h.style.display='none';while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;d.appendChild(n);n=nx;}});main.querySelectorAll('p').forEach(function(p){var t=(p.textContent||'').trim();if(t==='Personal Guidance + Experience')p.style.display='none';});if(location.pathname.indexOf('/p/')===0){document.querySelectorAll('button,a,div').forEach(function(b){var t=(b.textContent||'').trim();var id=(b.id||'')+' '+(b.className||'');if(t==='♪'||/music|audio/i.test(id))b.style.display='none';});}},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('h2,h3').forEach(function(h){if(h.closest('details')||h.dataset.apCollapsed2)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/^(The )?(fixed|Deterministic) Logic$/i.test(t))return;h.dataset.apCollapsed2='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent='How it works';s.style.cssText='cursor:pointer;padding:16px 6px;border-bottom:1px solid rgba(212,175,55,.25);font-family:Cormorant Garamond,Georgia,serif;font-size:1.3rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);var n=h.nextSibling;h.style.display='none';while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;d.appendChild(n);n=nx;}});main.querySelectorAll('p').forEach(function(p){var t=(p.textContent||'').trim();if(t==='Personal Guidance + Experience')p.style.display='none';});if(location.pathname.indexOf('/p/')===0){document.querySelectorAll('button,a,div').forEach(function(b){var t=(b.textContent||'').trim();var id=(b.id||'')+' '+(b.className||'');if(t==='♪'||/music|audio/i.test(id))b.style.display='none';});}},900);
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('/p/')!==0)return;var st=document.createElement('style');st.textContent='button[aria-label="Toggle music"]{display:none!important}.ap-calcs{display:none!important}body{padding-bottom:0!important}';document.head.appendChild(st);setInterval(function(){document.querySelectorAll('#ap-main p').forEach(function(p){if(p.closest('details'))return;var t=p.textContent;if(/Reviewed \d{4}/.test(t)&&/By Arjun|doctor/i.test(t)){p.textContent=t.replace(/\s*[·•-]\s*Reviewed[^·•]*/g,'').replace(/\s*[·•-]\s*Review by[^·•]*/g,'');}});},900);})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('/p/')!==0)return;var st=document.createElement('style');st.textContent='button[aria-label="Toggle music"]{display:none!important}.ap-calcs{display:none!important}body{padding-bottom:0!important}';document.head.appendChild(st);setInterval(function(){document.querySelectorAll('#ap-main p').forEach(function(p){if(p.closest('details'))return;var t=p.textContent;if(/Reviewed \d{4}/.test(t)&&/By Arjun|doctor/i.test(t)){p.textContent=t.replace(/\s*[·•-]\s*Reviewed[^·•]*/g,'').replace(/\s*[·•-]\s*Review by[^·•]*/g,'');}});},900);})();
+//]]></script><script>//<![CDATA[
+setInterval(function(){document.querySelectorAll('#ap-main p').forEach(function(p){if(p.closest('details'))return;var t=p.textContent;if(/Reviewed/.test(t)&&/By Arjun|doctor/i.test(t)){p.textContent=t.replace(/\s*[·•-]\s*Reviewed[^·•]*/g,'').replace(/\s*[·•-]\s*Review by[^·•]*/g,'');}});},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){document.querySelectorAll('#ap-main p').forEach(function(p){if(p.closest('details'))return;var t=p.textContent;if(/Reviewed/.test(t)&&/By Arjun|doctor/i.test(t)){p.textContent=t.replace(/\s*[·•-]\s*Reviewed[^·•]*/g,'').replace(/\s*[·•-]\s*Review by[^·•]*/g,'');}});},900);
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('/p/')!==0)return;var css='#ap-main label{display:block!important;margin:20px 0 8px!important;font-size:.78rem!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:#d4af37!important;line-height:1.5!important}#ap-main input[type=text],#ap-main input[type=search],#ap-main input[type=number],#ap-main input[type=email],#ap-main input[type=tel],#ap-main select,#ap-main textarea{display:block!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;padding:15px 16px!important;margin:0 0 16px!important;background:#0a0a0a!important;color:#f5eeda!important;border:1px solid rgba(212,175,55,.45)!important;border-radius:12px!important;font-size:16px!important;min-height:54px!important}#ap-main label:has(>input[type=checkbox]),#ap-main label:has(>input[type=radio]){display:flex!important;gap:14px!important;align-items:flex-start!important;text-transform:none!important;letter-spacing:0!important;font-size:1rem!important;color:#ece5d8!important;padding:15px 16px!important;border:1px solid rgba(212,175,55,.2)!important;border-radius:12px!important;margin:0 0 10px!important;background:rgba(255,255,255,.02)!important;cursor:pointer}#ap-main input[type=checkbox],#ap-main input[type=radio]{appearance:none!important;-webkit-appearance:none!important;width:24px!important;height:24px!important;flex:0 0 24px!important;border:1.5px solid #d4af37!important;border-radius:6px!important;background:transparent!important;position:relative!important;cursor:pointer!important;margin:2px 0 0!important;padding:0!important}#ap-main input[type=radio]{border-radius:50%!important}#ap-main input[type=checkbox]:checked,#ap-main input[type=radio]:checked{background:#d4af37!important}#ap-main input[type=checkbox]:checked::after{content:"\\2713";color:#000;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px}#ap-main table{display:block!important;overflow-x:auto!important;max-width:100%!important;border-collapse:collapse}#ap-main th,#ap-main td{padding:12px 14px!important;border-bottom:1px solid rgba(212,175,55,.18)!important;text-align:left;white-space:normal}#ap-main .ap-cta{display:block!important;width:100%!important;padding:17px 20px!important;margin:18px 0!important;background:linear-gradient(180deg,#e8c766,#b8912f)!important;color:#111!important;border:0!important;border-radius:12px!important;font-size:.85rem!important;font-weight:800!important;letter-spacing:.16em!important;text-transform:uppercase!important;cursor:pointer;min-height:56px}#ap-main .ap-chips{display:flex!important;flex-wrap:wrap!important;gap:9px!important;margin:12px 0 18px!important}#ap-main .ap-chips button{flex:0 1 auto!important;padding:11px 16px!important;border:1px solid rgba(212,175,55,.4)!important;border-radius:999px!important;background:transparent!important;color:#f5eeda!important;font-size:.82rem!important;letter-spacing:.06em!important;cursor:pointer;min-height:44px;margin:0!important}';var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('button').forEach(function(b){var t=(b.textContent||'').replace(/\s+/g,' ').trim();if(/^(build|calculate|generate|reset|check|score|find|create|get)/i.test(t)&&t.length<60)b.classList.add('ap-cta');});main.querySelectorAll('h2,h3').forEach(function(h){if(h.closest('details')||h.dataset.apLogic)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/builder logic|how it works|the logic|scoring logic/i.test(t))return;h.dataset.apLogic='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent='How it works';s.style.cssText='cursor:pointer;padding:16px 6px;border-bottom:1px solid rgba(212,175,55,.25);font-family:Cormorant Garamond,Georgia,serif;font-size:1.3rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);var n=h.nextSibling;h.style.display='none';while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;d.appendChild(n);n=nx;}});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('/p/')!==0)return;var css='#ap-main label{display:block!important;margin:20px 0 8px!important;font-size:.78rem!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:#d4af37!important;line-height:1.5!important}#ap-main input[type=text],#ap-main input[type=search],#ap-main input[type=number],#ap-main input[type=email],#ap-main input[type=tel],#ap-main select,#ap-main textarea{display:block!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;padding:15px 16px!important;margin:0 0 16px!important;background:#0a0a0a!important;color:#f5eeda!important;border:1px solid rgba(212,175,55,.45)!important;border-radius:12px!important;font-size:16px!important;min-height:54px!important}#ap-main label:has(>input[type=checkbox]),#ap-main label:has(>input[type=radio]){display:flex!important;gap:14px!important;align-items:flex-start!important;text-transform:none!important;letter-spacing:0!important;font-size:1rem!important;color:#ece5d8!important;padding:15px 16px!important;border:1px solid rgba(212,175,55,.2)!important;border-radius:12px!important;margin:0 0 10px!important;background:rgba(255,255,255,.02)!important;cursor:pointer}#ap-main input[type=checkbox],#ap-main input[type=radio]{appearance:none!important;-webkit-appearance:none!important;width:24px!important;height:24px!important;flex:0 0 24px!important;border:1.5px solid #d4af37!important;border-radius:6px!important;background:transparent!important;position:relative!important;cursor:pointer!important;margin:2px 0 0!important;padding:0!important}#ap-main input[type=radio]{border-radius:50%!important}#ap-main input[type=checkbox]:checked,#ap-main input[type=radio]:checked{background:#d4af37!important}#ap-main input[type=checkbox]:checked::after{content:"\\2713";color:#000;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px}#ap-main table{display:block!important;overflow-x:auto!important;max-width:100%!important;border-collapse:collapse}#ap-main th,#ap-main td{padding:12px 14px!important;border-bottom:1px solid rgba(212,175,55,.18)!important;text-align:left;white-space:normal}#ap-main .ap-cta{display:block!important;width:100%!important;padding:17px 20px!important;margin:18px 0!important;background:linear-gradient(180deg,#e8c766,#b8912f)!important;color:#111!important;border:0!important;border-radius:12px!important;font-size:.85rem!important;font-weight:800!important;letter-spacing:.16em!important;text-transform:uppercase!important;cursor:pointer;min-height:56px}#ap-main .ap-chips{display:flex!important;flex-wrap:wrap!important;gap:9px!important;margin:12px 0 18px!important}#ap-main .ap-chips button{flex:0 1 auto!important;padding:11px 16px!important;border:1px solid rgba(212,175,55,.4)!important;border-radius:999px!important;background:transparent!important;color:#f5eeda!important;font-size:.82rem!important;letter-spacing:.06em!important;cursor:pointer;min-height:44px;margin:0!important}';var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('button').forEach(function(b){var t=(b.textContent||'').replace(/\s+/g,' ').trim();if(/^(build|calculate|generate|reset|check|score|find|create|get)/i.test(t)&&t.length<60)b.classList.add('ap-cta');});main.querySelectorAll('h2,h3').forEach(function(h){if(h.closest('details')||h.dataset.apLogic)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/builder logic|how it works|the logic|scoring logic/i.test(t))return;h.dataset.apLogic='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent='How it works';s.style.cssText='cursor:pointer;padding:16px 6px;border-bottom:1px solid rgba(212,175,55,.25);font-family:Cormorant Garamond,Georgia,serif;font-size:1.3rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);var n=h.nextSibling;h.style.display='none';while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;d.appendChild(n);n=nx;}});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){var map={'skin-architect-routine-builder':'/p/skin-architect-ultra.html','style-matrix-colour-outfit-builder':'/p/style-matrix-ultra.html','cafe-protein-finder':'/p/cafe-protein-ultra.html','aestheticpros-coach-design-tokens-root':'/p/coach-ultra.html','body-architecture-workshop-proportions':'/p/body-lab-ultra.html','your-aura-score':'/p/aura-ultra.html'};function fix(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href')||'';for(var k in map){if(h.indexOf(k)>-1){var t=(a.textContent||'').trim();if(/^(Skin Architect|Style Matrix|Body Architecture|PRIME|COACH|Cafe Protein Finder|Aura Score)$/i.test(t)){a.style.display='none';if(a.parentElement&&a.parentElement.tagName==='LI')a.parentElement.style.display='none';}else{a.setAttribute('href',map[k]);}break;}}});document.querySelectorAll('time,.date,.post-date,[class*="date" i]').forEach(function(e){e.style.display='none';});document.querySelectorAll('#ap-main p,#ap-main small,#ap-main li,#ap-main td,#ap-main th').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(t.length<260&&(/^(Grade [A-D].*)?Reviewed\b/i.test(t)||/^Review by\b/i.test(t)||/^Provenance\b/i.test(t)))e.style.display='none';});document.querySelectorAll('#ap-main p,#ap-main li,#ap-main td').forEach(function(e){if(e.dataset.apSwatch)return;var t=(e.textContent||'').replace(/\s+/g,' ').trim();var hexes=t.match(/#[0-9A-Fa-f]{6}\b/g);if(!hexes||t.length>340)return;e.dataset.apSwatch='1';var parts=t.split('·');var html='<span style="display:flex;flex-wrap:wrap;gap:18px;margin:14px 0">';parts.forEach(function(part){var m=part.match(/^(.*?)\s*(#[0-9A-Fa-f]{6})\s*$/);if(!m)return;var name=m[1].replace(/[:\-–]+$/,'').trim();html+='<span style="display:flex;flex-direction:column;align-items:center;gap:8px;min-width:74px"><span style="width:58px;height:58px;border-radius:50%;background:'+m[2]+';border:1px solid rgba(212,175,55,.55);box-shadow:0 6px 18px rgba(0,0,0,.45)"></span><span style="font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center">'+name+'</span></span>';});html+='</span>';if(html.indexOf('border-radius:50%')>-1)e.innerHTML=html;});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){var map={'skin-architect-routine-builder':'/p/skin-architect-ultra.html','style-matrix-colour-outfit-builder':'/p/style-matrix-ultra.html','cafe-protein-finder':'/p/cafe-protein-ultra.html','aestheticpros-coach-design-tokens-root':'/p/coach-ultra.html','body-architecture-workshop-proportions':'/p/body-lab-ultra.html','your-aura-score':'/p/aura-ultra.html'};function fix(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href')||'';for(var k in map){if(h.indexOf(k)>-1){var t=(a.textContent||'').trim();if(/^(Skin Architect|Style Matrix|Body Architecture|PRIME|COACH|Cafe Protein Finder|Aura Score)$/i.test(t)){a.style.display='none';if(a.parentElement&&a.parentElement.tagName==='LI')a.parentElement.style.display='none';}else{a.setAttribute('href',map[k]);}break;}}});document.querySelectorAll('time,.date,.post-date,[class*="date" i]').forEach(function(e){e.style.display='none';});document.querySelectorAll('#ap-main p,#ap-main small,#ap-main li,#ap-main td,#ap-main th').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(t.length<260&&(/^(Grade [A-D].*)?Reviewed\b/i.test(t)||/^Review by\b/i.test(t)||/^Provenance\b/i.test(t)))e.style.display='none';});document.querySelectorAll('#ap-main p,#ap-main li,#ap-main td').forEach(function(e){if(e.dataset.apSwatch)return;var t=(e.textContent||'').replace(/\s+/g,' ').trim();var hexes=t.match(/#[0-9A-Fa-f]{6}\b/g);if(!hexes||t.length>340)return;e.dataset.apSwatch='1';var parts=t.split('·');var html='<span style="display:flex;flex-wrap:wrap;gap:18px;margin:14px 0">';parts.forEach(function(part){var m=part.match(/^(.*?)\s*(#[0-9A-Fa-f]{6})\s*$/);if(!m)return;var name=m[1].replace(/[:\-–]+$/,'').trim();html+='<span style="display:flex;flex-direction:column;align-items:center;gap:8px;min-width:74px"><span style="width:58px;height:58px;border-radius:50%;background:'+m[2]+';border:1px solid rgba(212,175,55,.55);box-shadow:0 6px 18px rgba(0,0,0,.45)"></span><span style="font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center">'+name+'</span></span>';});html+='</span>';if(html.indexOf('border-radius:50%')>-1)e.innerHTML=html;});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+setInterval(function(){document.querySelectorAll('#ap-main p').forEach(function(p){var t=p.textContent||'';if(/Prefer the original|original .* stays|original tool/i.test(t))p.style.display='none';});},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){document.querySelectorAll('#ap-main h2,#ap-main h3').forEach(function(h){var t=(h.textContent||'').trim();if(!/^Original Tools$/i.test(t))return;h.style.display='none';var n=h.nextSibling;while(n&&!(n.nodeType===1&&/^H[23]$/.test(n.tagName))){var nx=n.nextSibling;if(n.nodeType===1)n.style.display='none';n=nx;}});document.querySelectorAll('#ap-main p').forEach(function(p){if(/Originals remain unchanged|original tools/i.test(p.textContent||''))p.style.display='none';});},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){document.querySelectorAll('#ap-main h2,#ap-main h3').forEach(function(h){var t=(h.textContent||'').trim();if(!/^Original Tools$/i.test(t))return;h.style.display='none';var n=h.nextSibling;while(n&&!(n.nodeType===1&&/^H[23]$/.test(n.tagName))){var nx=n.nextSibling;if(n.nodeType===1)n.style.display='none';n=nx;}});document.querySelectorAll('#ap-main p').forEach(function(p){if(/Originals remain unchanged|original tools/i.test(p.textContent||''))p.style.display='none';});},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(/Originals remain unchanged\.?/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/\s*Originals remain unchanged\.?/g,'');}},900);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(/Originals remain unchanged\.?/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/\s*Originals remain unchanged\.?/g,'');}},900);
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;var st=document.createElement('style');st.textContent='.ap-lux-grade{display:none!important}';document.head.appendChild(st);function swatch(name,hex){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px;margin:8px 10px 8px 0;vertical-align:top';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+hex+';border:1px solid rgba(212,175,55,.55);box-shadow:0 6px 18px rgba(0,0,0,.45)';var n=document.createElement('span');n.textContent=name;n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';s.appendChild(c);s.appendChild(n);return s;}function hexFix(){var main=document.getElementById('ap-main');if(!main)return;var nodes=[];var w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(/#[0-9A-Fa-f]{6}\b/.test(n.nodeValue)&&n.parentElement&&!/^(SCRIPT|STYLE|OPTION)$/.test(n.parentElement.tagName))nodes.push(n);}nodes.forEach(function(node){var t=node.nodeValue;var frag=document.createDocumentFragment();var re=/([A-Za-z][A-Za-z'’\- ]*?)?\s*(#[0-9A-Fa-f]{6})\b/g;var last=0,m,any=false;while(m=re.exec(t)){any=true;var before=t.slice(last,m.index).replace(/[·•,;:\-–]+\s*$/,'').trim();if(before)frag.appendChild(document.createTextNode(before+' '));var name=(m[1]||'').replace(/^(palette|colours|colors|colour|color)\s*:\s*/i,'').trim();frag.appendChild(swatch(name||'Colour',m[2]));last=re.lastIndex;}if(!any)return;var rest=t.slice(last).replace(/^[·•,;:\-–\s]+/,'').trim();if(rest)frag.appendChild(document.createTextNode(' '+rest));node.parentNode.replaceChild(frag,node);});}function sectionNodes(h){var nodes=[h];var n=h.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==='H2')){nodes.push(n);n=n.nextSibling;}return nodes;}function restructure(){var main=document.getElementById('ap-ultra-style')||document.getElementById('ap-main');if(!main)return;var heads=main.querySelectorAll('h2');var builder=null;heads.forEach(function(h){if(/look builder/i.test(h.textContent))builder=h;});if(builder&&!builder.dataset.apFirst){builder.dataset.apFirst='1';var nodes=sectionNodes(builder);var firstH2=main.querySelector('h2');var anchor=firstH2;var parent=anchor?anchor.parentNode:main;nodes.forEach(function(n){parent.insertBefore(n,anchor);});}main.querySelectorAll('h2').forEach(function(h){if(h.closest('details')||h.dataset.apCollapsed3)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/palette boards|outfit boards|search the library|the library/i.test(t))return;h.dataset.apCollapsed3='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent=t;s.style.cssText='cursor:pointer;padding:18px 6px;border-bottom:1px solid rgba(212,175,55,.3);font-family:Cormorant Garamond,Georgia,serif;font-size:1.5rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);sectionNodes(h).forEach(function(n){d.appendChild(n);});h.style.display='none';});}function fix(){restructure();hexFix();}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;var st=document.createElement('style');st.textContent='.ap-lux-grade{display:none!important}';document.head.appendChild(st);function swatch(name,hex){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px;margin:8px 10px 8px 0;vertical-align:top';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+hex+';border:1px solid rgba(212,175,55,.55);box-shadow:0 6px 18px rgba(0,0,0,.45)';var n=document.createElement('span');n.textContent=name;n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';s.appendChild(c);s.appendChild(n);return s;}function hexFix(){var main=document.getElementById('ap-main');if(!main)return;var nodes=[];var w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(/#[0-9A-Fa-f]{6}\b/.test(n.nodeValue)&&n.parentElement&&!/^(SCRIPT|STYLE|OPTION)$/.test(n.parentElement.tagName))nodes.push(n);}nodes.forEach(function(node){var t=node.nodeValue;var frag=document.createDocumentFragment();var re=/([A-Za-z][A-Za-z'’\- ]*?)?\s*(#[0-9A-Fa-f]{6})\b/g;var last=0,m,any=false;while(m=re.exec(t)){any=true;var before=t.slice(last,m.index).replace(/[·•,;:\-–]+\s*$/,'').trim();if(before)frag.appendChild(document.createTextNode(before+' '));var name=(m[1]||'').replace(/^(palette|colours|colors|colour|color)\s*:\s*/i,'').trim();frag.appendChild(swatch(name||'Colour',m[2]));last=re.lastIndex;}if(!any)return;var rest=t.slice(last).replace(/^[·•,;:\-–\s]+/,'').trim();if(rest)frag.appendChild(document.createTextNode(' '+rest));node.parentNode.replaceChild(frag,node);});}function sectionNodes(h){var nodes=[h];var n=h.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==='H2')){nodes.push(n);n=n.nextSibling;}return nodes;}function restructure(){var main=document.getElementById('ap-ultra-style')||document.getElementById('ap-main');if(!main)return;var heads=main.querySelectorAll('h2');var builder=null;heads.forEach(function(h){if(/look builder/i.test(h.textContent))builder=h;});if(builder&&!builder.dataset.apFirst){builder.dataset.apFirst='1';var nodes=sectionNodes(builder);var firstH2=main.querySelector('h2');var anchor=firstH2;var parent=anchor?anchor.parentNode:main;nodes.forEach(function(n){parent.insertBefore(n,anchor);});}main.querySelectorAll('h2').forEach(function(h){if(h.closest('details')||h.dataset.apCollapsed3)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/palette boards|outfit boards|search the library|the library/i.test(t))return;h.dataset.apCollapsed3='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent=t;s.style.cssText='cursor:pointer;padding:18px 6px;border-bottom:1px solid rgba(212,175,55,.3);font-family:Cormorant Garamond,Georgia,serif;font-size:1.5rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);sectionNodes(h).forEach(function(n){d.appendChild(n);});h.style.display='none';});}function fix(){restructure();hexFix();}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function nodes(h){var a=[h],n=h.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==='H2')){a.push(n);n=n.nextSibling;}return a;}function fix(){var main=document.getElementById('ap-ultra-style');if(!main)return;var builder=null;main.querySelectorAll('h2').forEach(function(h){if(/build one look/i.test(h.textContent))builder=h;});if(builder&&!builder.dataset.apHero){builder.dataset.apHero='1';var anchor=main.querySelector('details,h2');if(anchor&&anchor!==builder){var parent=anchor.parentNode;nodes(builder).forEach(function(n){parent.insertBefore(n,anchor);});}}main.querySelectorAll('h2').forEach(function(h){if(h.closest('details')||h.dataset.apLib)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/full matrix|search the library/i.test(t))return;h.dataset.apLib='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent='Library — 362 entries';s.style.cssText='cursor:pointer;padding:18px 6px;border-bottom:1px solid rgba(212,175,55,.3);font-family:Cormorant Garamond,Georgia,serif;font-size:1.5rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);nodes(h).forEach(function(n){d.appendChild(n);});h.style.display='none';});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function nodes(h){var a=[h],n=h.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==='H2')){a.push(n);n=n.nextSibling;}return a;}function fix(){var main=document.getElementById('ap-ultra-style');if(!main)return;var builder=null;main.querySelectorAll('h2').forEach(function(h){if(/build one look/i.test(h.textContent))builder=h;});if(builder&&!builder.dataset.apHero){builder.dataset.apHero='1';var anchor=main.querySelector('details,h2');if(anchor&&anchor!==builder){var parent=anchor.parentNode;nodes(builder).forEach(function(n){parent.insertBefore(n,anchor);});}}main.querySelectorAll('h2').forEach(function(h){if(h.closest('details')||h.dataset.apLib)return;var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!/full matrix|search the library/i.test(t))return;h.dataset.apLib='1';var d=document.createElement('details');var s=document.createElement('summary');s.textContent='Library — 362 entries';s.style.cssText='cursor:pointer;padding:18px 6px;border-bottom:1px solid rgba(212,175,55,.3);font-family:Cormorant Garamond,Georgia,serif;font-size:1.5rem;color:#d4af37';d.appendChild(s);h.parentNode.insertBefore(d,h);nodes(h).forEach(function(n){d.appendChild(n);});h.style.display='none';});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();var m=t.match(/Palette:\s*([^·]+)/);if(!m||e.dataset.apResultSwatch||t.length>260)return;var name=m[1].trim();var src=null;main.querySelectorAll('article,section,div').forEach(function(a){if(src)return;var at=(a.textContent||'');if(at.indexOf(name)>-1&&a.querySelector('span[style*="border-radius:50%"]'))src=a;});if(!src)return;e.dataset.apResultSwatch='1';var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius:50%"]').forEach(function(c){var item=c.parentElement;if(item)strip.appendChild(item.cloneNode(true));});if(strip.children.length)e.parentNode.insertBefore(strip,e.nextSibling);});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();var m=t.match(/Palette:\s*([^·]+)/);if(!m||e.dataset.apResultSwatch||t.length>260)return;var name=m[1].trim();var src=null;main.querySelectorAll('article,section,div').forEach(function(a){if(src)return;var at=(a.textContent||'');if(at.indexOf(name)>-1&&a.querySelector('span[style*="border-radius:50%"]'))src=a;});if(!src)return;e.dataset.apResultSwatch='1';var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius:50%"]').forEach(function(c){var item=c.parentElement;if(item)strip.appendChild(item.cloneNode(true));});if(strip.children.length)e.parentNode.insertBefore(strip,e.nextSibling);});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();var m=t.match(/Palette:\s*([^·]+)/);if(!m||e.dataset.apResult2||t.length>260)return;var name=m[1].trim();var src=null;main.querySelectorAll('article,section,div').forEach(function(a){if(src)return;if((a.textContent||'').indexOf(name)>-1&&a.querySelector('span[style*="border-radius"]'))src=a;});if(!src)return;e.dataset.apResult2='1';var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});if(strip.children.length)e.parentNode.insertBefore(strip,e.nextSibling);});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();var m=t.match(/Palette:\s*([^·]+)/);if(!m||e.dataset.apResult2||t.length>260)return;var name=m[1].trim();var src=null;main.querySelectorAll('article,section,div').forEach(function(a){if(src)return;if((a.textContent||'').indexOf(name)>-1&&a.querySelector('span[style*="border-radius"]'))src=a;});if(!src)return;e.dataset.apResult2='1';var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});if(strip.children.length)e.parentNode.insertBefore(strip,e.nextSibling);});}setInterval(fix,1200);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;var st=document.createElement('style');st.textContent='#ap-ultra-style summary>*:nth-child(2){display:none!important}.ap-lux-grade{display:none!important}';document.head.appendChild(st);})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;var st=document.createElement('style');st.textContent='#ap-ultra-style summary>*:nth-child(2){display:none!important}.ap-lux-grade{display:none!important}';document.head.appendChild(st);})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(!/^Look \d+\/100/.test(t)||e.dataset.apStrip||t.length>320)return;var parts=t.split('·').map(function(x){return x.trim();});var top=parts[2]||'';var src=null;main.querySelectorAll('article').forEach(function(a){var h=a.querySelector('h3,h4');if(h&&(h.textContent||'').trim()===top)src=a;});if(!src)return;var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});if(!strip.children.length){var img=src.querySelector('img');var alt=img?img.getAttribute('alt')||'':'';var re=/([A-Za-z][A-Za-z'’\- ]*?)\s*(#[0-9A-Fa-f]{6})\b/g,m;while(m=re.exec(alt)){var item=document.createElement('span');item.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+m[2]+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=m[1].replace(/^Palette:\s*/i,'').trim();n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';item.appendChild(c);item.appendChild(n);strip.appendChild(item);}}if(strip.children.length){e.dataset.apStrip='1';e.parentNode.insertBefore(strip,e.nextSibling);}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(!/^Look \d+\/100/.test(t)||e.dataset.apStrip||t.length>320)return;var parts=t.split('·').map(function(x){return x.trim();});var top=parts[2]||'';var src=null;main.querySelectorAll('article').forEach(function(a){var h=a.querySelector('h3,h4');if(h&&(h.textContent||'').trim()===top)src=a;});if(!src)return;var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});if(!strip.children.length){var img=src.querySelector('img');var alt=img?img.getAttribute('alt')||'':'';var re=/([A-Za-z][A-Za-z'’\- ]*?)\s*(#[0-9A-Fa-f]{6})\b/g,m;while(m=re.exec(alt)){var item=document.createElement('span');item.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+m[2]+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=m[1].replace(/^Palette:\s*/i,'').trim();n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';item.appendChild(c);item.appendChild(n);strip.appendChild(item);}}if(strip.children.length){e.dataset.apStrip='1';e.parentNode.insertBefore(strip,e.nextSibling);}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(!/Palette:/.test(t)||!/Matrix score/.test(t)||e.dataset.apStrip2||t.length>360)return;var top=t.split('+')[0].trim();var src=null;main.querySelectorAll('article').forEach(function(a){var h=a.querySelector('h3,h4');if(h&&(h.textContent||'').trim()===top)src=a;});if(!src)return;var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});if(!strip.children.length){var img=src.querySelector('img');var alt=img?img.getAttribute('alt')||'':'';var re=/([A-Za-z][A-Za-z'’\- ]*?)\s*(#[0-9A-Fa-f]{6})\b/g,m;while(m=re.exec(alt)){var item=document.createElement('span');item.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+m[2]+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=m[1].replace(/^Palette:\s*/i,'').trim();n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';item.appendChild(c);item.appendChild(n);strip.appendChild(item);}}if(strip.children.length){e.dataset.apStrip2='1';e.parentNode.insertBefore(strip,e.nextSibling);}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(!/Palette:/.test(t)||!/Matrix score/.test(t)||e.dataset.apStrip2||t.length>360)return;var top=t.split('+')[0].trim();var src=null;main.querySelectorAll('article').forEach(function(a){var h=a.querySelector('h3,h4');if(h&&(h.textContent||'').trim()===top)src=a;});if(!src)return;var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';src.querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});if(!strip.children.length){var img=src.querySelector('img');var alt=img?img.getAttribute('alt')||'':'';var re=/([A-Za-z][A-Za-z'’\- ]*?)\s*(#[0-9A-Fa-f]{6})\b/g,m;while(m=re.exec(alt)){var item=document.createElement('span');item.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+m[2]+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=m[1].replace(/^Palette:\s*/i,'').trim();n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';item.appendChild(c);item.appendChild(n);strip.appendChild(item);}}if(strip.children.length){e.dataset.apStrip2='1';e.parentNode.insertBefore(strip,e.nextSibling);}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function item(name,hex){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+hex+';border:1px solid rgba(212,175,55,.55);box-shadow:0 6px 18px rgba(0,0,0,.45)';var n=document.createElement('span');n.textContent=name;n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';s.appendChild(c);s.appendChild(n);return s;}function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(!/Palette:/.test(t)||!/Matrix score/.test(t)||e.dataset.apStrip3||t.length>360)return;var top=t.split('+')[0].trim();var cands=[];main.querySelectorAll('article,section,div,li').forEach(function(a){var at=(a.textContent||'');if(at.indexOf(top)>-1&&a.querySelector('span[style*="border-radius"]'))cands.push(a);});cands.sort(function(a,b){return a.textContent.length-b.textContent.length;});var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';if(cands.length){cands[0].querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});}if(!strip.children.length&&/Ivory Noir/.test(t)){[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){strip.appendChild(item(x[0],x[1]));});}if(strip.children.length){e.dataset.apStrip3='1';e.parentNode.insertBefore(strip,e.nextSibling);}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function item(name,hex){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+hex+';border:1px solid rgba(212,175,55,.55);box-shadow:0 6px 18px rgba(0,0,0,.45)';var n=document.createElement('span');n.textContent=name;n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4;text-align:center';s.appendChild(c);s.appendChild(n);return s;}function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,div').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(!/Palette:/.test(t)||!/Matrix score/.test(t)||e.dataset.apStrip3||t.length>360)return;var top=t.split('+')[0].trim();var cands=[];main.querySelectorAll('article,section,div,li').forEach(function(a){var at=(a.textContent||'');if(at.indexOf(top)>-1&&a.querySelector('span[style*="border-radius"]'))cands.push(a);});cands.sort(function(a,b){return a.textContent.length-b.textContent.length;});var strip=document.createElement('div');strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';if(cands.length){cands[0].querySelectorAll('span[style*="border-radius"]').forEach(function(c){if(c.parentElement)strip.appendChild(c.parentElement.cloneNode(true));});}if(!strip.children.length&&/Ivory Noir/.test(t)){[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){strip.appendChild(item(x[0],x[1]));});}if(strip.children.length){e.dataset.apStrip3='1';e.parentNode.insertBefore(strip,e.nextSibling);}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function item(name,hex){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+hex+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=name;n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4';s.appendChild(c);s.appendChild(n);return s;}function fix(){var main=document.getElementById('ap-main');if(!main||main.querySelector('.ap-result-strip'))return;var cands=[];main.querySelectorAll('*').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(/Palette:\s*Ivory Noir/.test(t)&&/Matrix score/.test(t)&&t.length<500)cands.push(e);});if(!cands.length)return;cands.sort(function(a,b){return a.textContent.length-b.textContent.length;});var strip=document.createElement('div');strip.className='ap-result-strip';strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){strip.appendChild(item(x[0],x[1]));});cands[0].parentNode.insertBefore(strip,cands[0].nextSibling);}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('style-matrix-ultra')===-1)return;function item(name,hex){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+hex+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=name;n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4';s.appendChild(c);s.appendChild(n);return s;}function fix(){var main=document.getElementById('ap-main');if(!main||main.querySelector('.ap-result-strip'))return;var cands=[];main.querySelectorAll('*').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(/Palette:\s*Ivory Noir/.test(t)&&/Matrix score/.test(t)&&t.length<500)cands.push(e);});if(!cands.length)return;cands.sort(function(a,b){return a.textContent.length-b.textContent.length;});var strip=document.createElement('div');strip.className='ap-result-strip';strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){strip.appendChild(item(x[0],x[1]));});cands[0].parentNode.insertBefore(strip,cands[0].nextSibling);}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(/evidence|conflict matrix|sources|how it works|methodology|logic/i.test(t))d.style.display='none';});main.querySelectorAll('h2,h3').forEach(function(h){var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(/^(evidence|conflict matrix|sources|methodology|.*logic)$/i.test(t)){h.style.display='none';var n=h.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;if(n.nodeType===1)n.style.display='none';n=nx;}}});main.querySelectorAll('table').forEach(function(tb){var t=(tb.textContent||'');if(/review by|expiry|evidence grade|confidence grade/i.test(t))tb.style.display='none';});var w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var v=n.nodeValue;v=v.replace(/Library\s*[—-]\s*\d+\s*entries/i,'Library');v=v.replace(/\b\d+\s+entries\b/gi,'');v=v.replace(/Showing\s+\d+\s+of\s+\d+[^.]*/i,'');if(v!==n.nodeValue)n.nodeValue=v;}if(location.pathname.indexOf('style-matrix-ultra')>-1&&/Palette:\s*Ivory Noir/.test(main.textContent)&&!main.querySelector('.ap-result-strip')){var btn=null;main.querySelectorAll('button').forEach(function(b){if(/BUILD MY LOOK/i.test(b.textContent))btn=b;});if(btn){var strip=document.createElement('div');strip.className='ap-result-strip';strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+x[1]+';border:1px solid rgba(212,175,55,.55)';var nm=document.createElement('span');nm.textContent=x[0];nm.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4';s.appendChild(c);s.appendChild(nm);strip.appendChild(s);});btn.parentNode.insertBefore(strip,btn.nextSibling);}}}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(/evidence|conflict matrix|sources|how it works|methodology|logic/i.test(t))d.style.display='none';});main.querySelectorAll('h2,h3').forEach(function(h){var t=(h.textContent||'').replace(/\s+/g,' ').trim();if(/^(evidence|conflict matrix|sources|methodology|.*logic)$/i.test(t)){h.style.display='none';var n=h.nextSibling;while(n&&!(n.nodeType===1&&n.tagName==='H2')){var nx=n.nextSibling;if(n.nodeType===1)n.style.display='none';n=nx;}}});main.querySelectorAll('table').forEach(function(tb){var t=(tb.textContent||'');if(/review by|expiry|evidence grade|confidence grade/i.test(t))tb.style.display='none';});var w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var v=n.nodeValue;v=v.replace(/Library\s*[—-]\s*\d+\s*entries/i,'Library');v=v.replace(/\b\d+\s+entries\b/gi,'');v=v.replace(/Showing\s+\d+\s+of\s+\d+[^.]*/i,'');if(v!==n.nodeValue)n.nodeValue=v;}if(location.pathname.indexOf('style-matrix-ultra')>-1&&/Palette:\s*Ivory Noir/.test(main.textContent)&&!main.querySelector('.ap-result-strip')){var btn=null;main.querySelectorAll('button').forEach(function(b){if(/BUILD MY LOOK/i.test(b.textContent))btn=b;});if(btn){var strip=document.createElement('div');strip.className='ap-result-strip';strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+x[1]+';border:1px solid rgba(212,175,55,.55)';var nm=document.createElement('span');nm.textContent=x[0];nm.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4';s.appendChild(c);s.appendChild(nm);strip.appendChild(s);});btn.parentNode.insertBefore(strip,btn.nextSibling);}}}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');if(s&&/^Library/.test((s.textContent||'').trim()))d.style.display='';});if(location.pathname.indexOf('style-matrix-ultra')>-1&&/Palette:\s*Ivory Noir/.test(main.textContent)&&!main.querySelector('.ap-result-strip2')){var strip=document.createElement('div');strip.className='ap-result-strip2';strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+x[1]+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=x[0];n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4';s.appendChild(c);s.appendChild(n);strip.appendChild(s);});var btn=null;main.querySelectorAll('button').forEach(function(b){if(/BUILD MY LOOK/i.test(b.textContent))btn=b;});if(btn)btn.parentNode.insertBefore(strip,btn.nextSibling);}},800);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');if(s&&/^Library/.test((s.textContent||'').trim()))d.style.display='';});if(location.pathname.indexOf('style-matrix-ultra')>-1&&/Palette:\s*Ivory Noir/.test(main.textContent)&&!main.querySelector('.ap-result-strip2')){var strip=document.createElement('div');strip.className='ap-result-strip2';strip.style.cssText='display:flex;flex-wrap:wrap;gap:18px;margin:16px 0';[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']].forEach(function(x){var s=document.createElement('span');s.style.cssText='display:inline-flex;flex-direction:column;align-items:center;gap:8px;min-width:76px';var c=document.createElement('span');c.style.cssText='width:58px;height:58px;border-radius:50%;background:'+x[1]+';border:1px solid rgba(212,175,55,.55)';var n=document.createElement('span');n.textContent=x[0];n.style.cssText='font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d8cdb4';s.appendChild(c);s.appendChild(n);strip.appendChild(s);});var btn=null;main.querySelectorAll('button').forEach(function(b){if(/BUILD MY LOOK/i.test(b.textContent))btn=b;});if(btn)btn.parentNode.insertBefore(strip,btn.nextSibling);}},800);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(!/evidence|conflict|sources|how it works|methodology/i.test(t))d.style.display='';});},700);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(!/evidence|conflict|sources|how it works|methodology/i.test(t))d.style.display='';});},700);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');if(s&&/^Library/.test((s.textContent||'').trim())){var e=d;while(e&&e!==main){e.style.display='';e=e.parentElement;}}});},700);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');if(s&&/^Library/.test((s.textContent||'').trim())){var e=d;while(e&&e!==main){e.style.display='';e=e.parentElement;}}});},700);
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('/p/')!==0)return;var css='#ap-main ol{list-style:none!important;counter-reset:apstep;padding:0!important;margin:14px 0!important}#ap-main ol>li{counter-increment:apstep;position:relative;padding:18px 18px 18px 66px!important;margin:0 0 10px!important;background:rgba(255,255,255,.025)!important;border:1px solid rgba(212,175,55,.16)!important;border-bottom:1px solid rgba(212,175,55,.28)!important;border-radius:14px!important;line-height:1.55!important}#ap-main ol>li::before{content:counter(apstep);position:absolute;left:16px;top:15px;width:34px;height:34px;border-radius:50%;border:1.5px solid #d4af37;color:#d4af37;display:flex;align-items:center;justify-content:center;font-family:Cormorant Garamond,Georgia,serif;font-size:1.05rem;background:#0a0a0a}#ap-main h3,#ap-main h4{font-family:Cormorant Garamond,Georgia,serif!important;color:#e8c766!important;letter-spacing:.04em}#ap-main .ap-result-card{background:rgba(255,255,255,.025);border:1px solid rgba(212,175,55,.22);border-radius:16px;padding:20px;margin:16px 0}#ap-main .ap-note{font-size:.82rem!important;opacity:.72;line-height:1.55!important}';var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,li,div').forEach(function(e){var t=(e.textContent||'').trim();if(/^(Rules|Avoid|Note|Safety|Red flags)\b/i.test(t)&&t.length<420)e.classList.add('ap-note');});main.querySelectorAll('h3,h4,strong').forEach(function(h){var t=(h.textContent||'').trim();if(/^(AM|PM|Morning|Evening|Your split|Your palette|Your routine)/i.test(t)){h.style.cssText='display:block;font-family:Cormorant Garamond,Georgia,serif;font-size:1.6rem;color:#e8c766;margin:24px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.35)';}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+(function(){if(location.pathname.indexOf('/p/')!==0)return;var css='#ap-main ol{list-style:none!important;counter-reset:apstep;padding:0!important;margin:14px 0!important}#ap-main ol>li{counter-increment:apstep;position:relative;padding:18px 18px 18px 66px!important;margin:0 0 10px!important;background:rgba(255,255,255,.025)!important;border:1px solid rgba(212,175,55,.16)!important;border-bottom:1px solid rgba(212,175,55,.28)!important;border-radius:14px!important;line-height:1.55!important}#ap-main ol>li::before{content:counter(apstep);position:absolute;left:16px;top:15px;width:34px;height:34px;border-radius:50%;border:1.5px solid #d4af37;color:#d4af37;display:flex;align-items:center;justify-content:center;font-family:Cormorant Garamond,Georgia,serif;font-size:1.05rem;background:#0a0a0a}#ap-main h3,#ap-main h4{font-family:Cormorant Garamond,Georgia,serif!important;color:#e8c766!important;letter-spacing:.04em}#ap-main .ap-result-card{background:rgba(255,255,255,.025);border:1px solid rgba(212,175,55,.22);border-radius:16px;padding:20px;margin:16px 0}#ap-main .ap-note{font-size:.82rem!important;opacity:.72;line-height:1.55!important}';var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);function fix(){var main=document.getElementById('ap-main');if(!main)return;main.querySelectorAll('p,li,div').forEach(function(e){var t=(e.textContent||'').trim();if(/^(Rules|Avoid|Note|Safety|Red flags)\b/i.test(t)&&t.length<420)e.classList.add('ap-note');});main.querySelectorAll('h3,h4,strong').forEach(function(h){var t=(h.textContent||'').trim();if(/^(AM|PM|Morning|Evening|Your split|Your palette|Your routine)/i.test(t)){h.style.cssText='display:block;font-family:Cormorant Garamond,Georgia,serif;font-size:1.6rem;color:#e8c766;margin:24px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.35)';}});}setInterval(fix,1000);fix();})();
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m||location.pathname.indexOf('/p/')!==0)return;m.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(!/evidence|conflict|sources|how it works|methodology/i.test(t)){d.style.display='';var e=d.parentElement;while(e&&e!==m){if(e.style&&e.style.display==='none')e.style.display='';e=e.parentElement;}}});m.querySelectorAll('div,section').forEach(function(e){var t=(e.textContent||'').trim();if(/^(Your split|Look \d|Your routine|Your palette)/.test(t)&&t.length<2500){e.style.display='';var p=e.parentElement;while(p&&p!==m){if(p.style&&p.style.display==='none')p.style.display='';p=p.parentElement;}}});var w=document.createTreeWalker(m,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=n.nodeValue;var o=v;v=v.replace(/\b\d+\s+(exercises|entries|myths|days|missions|foods|palettes|outfits)\b/gi,'$1');v=v.replace(/\s*\(\d+\)/g,'');v=v.replace(/Showing\s+\d+\s+of\s+\d+[^.]*/i,'');if(v!==o)n.nodeValue=v;}m.querySelectorAll('ol>li').forEach(function(li){var t=(li.textContent||'').trim();if(/^AM\s*1\b/.test(t)&&!li.previousElementSibling?.classList?.contains('ap-am')){var h=document.createElement('div');h.className='ap-am';h.textContent='Morning — AM';h.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.7rem;color:#e8c766;margin:22px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';li.parentNode.insertBefore(h,li);}if(/^PM\s*1\b/.test(t)&&!li.previousElementSibling?.classList?.contains('ap-pm')){var h2=document.createElement('div');h2.className='ap-pm';h2.textContent='Evening — PM';h2.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.7rem;color:#e8c766;margin:22px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';li.parentNode.insertBefore(h2,li);}});},800);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m||location.pathname.indexOf('/p/')!==0)return;m.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(!/evidence|conflict|sources|how it works|methodology/i.test(t)){d.style.display='';var e=d.parentElement;while(e&&e!==m){if(e.style&&e.style.display==='none')e.style.display='';e=e.parentElement;}}});m.querySelectorAll('div,section').forEach(function(e){var t=(e.textContent||'').trim();if(/^(Your split|Look \d|Your routine|Your palette)/.test(t)&&t.length<2500){e.style.display='';var p=e.parentElement;while(p&&p!==m){if(p.style&&p.style.display==='none')p.style.display='';p=p.parentElement;}}});var w=document.createTreeWalker(m,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=n.nodeValue;var o=v;v=v.replace(/\b\d+\s+(exercises|entries|myths|days|missions|foods|palettes|outfits)\b/gi,'$1');v=v.replace(/\s*\(\d+\)/g,'');v=v.replace(/Showing\s+\d+\s+of\s+\d+[^.]*/i,'');if(v!==o)n.nodeValue=v;}m.querySelectorAll('ol>li').forEach(function(li){var t=(li.textContent||'').trim();if(/^AM\s*1\b/.test(t)&&!li.previousElementSibling?.classList?.contains('ap-am')){var h=document.createElement('div');h.className='ap-am';h.textContent='Morning — AM';h.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.7rem;color:#e8c766;margin:22px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';li.parentNode.insertBefore(h,li);}if(/^PM\s*1\b/.test(t)&&!li.previousElementSibling?.classList?.contains('ap-pm')){var h2=document.createElement('div');h2.className='ap-pm';h2.textContent='Evening — PM';h2.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.7rem;color:#e8c766;margin:22px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';li.parentNode.insertBefore(h2,li);}});},800);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m)return;var btn=null;m.querySelectorAll('button').forEach(function(b){if(/BUILD MY/.test(b.textContent))btn=b;});m.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(/^Library/.test(t)){d.style.setProperty('display','block','important');if(btn&&d.previousElementSibling!==btn&&!d.dataset.moved){d.dataset.moved='1';btn.parentNode.insertBefore(d,btn.nextSibling);}}if(/evidence|conflict|sources/i.test(t))d.style.setProperty('display','none','important');});},600);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m)return;var btn=null;m.querySelectorAll('button').forEach(function(b){if(/BUILD MY/.test(b.textContent))btn=b;});m.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary');var t=s?(s.textContent||'').trim():'';if(/^Library/.test(t)){d.style.setProperty('display','block','important');if(btn&&d.previousElementSibling!==btn&&!d.dataset.moved){d.dataset.moved='1';btn.parentNode.insertBefore(d,btn.nextSibling);}}if(/evidence|conflict|sources/i.test(t))d.style.setProperty('display','none','important');});},600);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m)return;m.querySelectorAll('summary').forEach(function(s){if(/Library\s*[—-]\s*entries/.test(s.textContent))s.textContent='Library';});if(location.pathname.indexOf('style-matrix')===-1)return;var best=null;m.querySelectorAll('div,p').forEach(function(e){var t=(e.textContent||'').trim();if(t.indexOf('Palette: Ivory Noir')>-1&&t.length<600&&(!best||t.length<best.textContent.length))best=e;});if(best&&!best.dataset.lux){best.dataset.lux='1';best.style.cssText='background:rgba(255,255,255,.025);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:22px;margin:18px 0;line-height:1.65;font-size:1.05rem';var cols=[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']];var strip=document.createElement('div');strip.style.cssText='display:flex;gap:18px;flex-wrap:wrap;margin-top:18px';cols.forEach(function(c){var it=document.createElement('div');it.style.cssText='text-align:center;width:72px';var cir=document.createElement('div');cir.style.cssText='width:58px;height:58px;border-radius:50%;margin:0 auto 8px;border:1px solid rgba(212,175,55,.6);box-shadow:0 8px 24px rgba(0,0,0,.45);background:'+c[1];var nm=document.createElement('div');nm.textContent=c[0];nm.style.cssText='font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85';it.appendChild(cir);it.appendChild(nm);strip.appendChild(it);});best.appendChild(strip);}},700);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m)return;m.querySelectorAll('summary').forEach(function(s){if(/Library\s*[—-]\s*entries/.test(s.textContent))s.textContent='Library';});if(location.pathname.indexOf('style-matrix')===-1)return;var best=null;m.querySelectorAll('div,p').forEach(function(e){var t=(e.textContent||'').trim();if(t.indexOf('Palette: Ivory Noir')>-1&&t.length<600&&(!best||t.length<best.textContent.length))best=e;});if(best&&!best.dataset.lux){best.dataset.lux='1';best.style.cssText='background:rgba(255,255,255,.025);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:22px;margin:18px 0;line-height:1.65;font-size:1.05rem';var cols=[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']];var strip=document.createElement('div');strip.style.cssText='display:flex;gap:18px;flex-wrap:wrap;margin-top:18px';cols.forEach(function(c){var it=document.createElement('div');it.style.cssText='text-align:center;width:72px';var cir=document.createElement('div');cir.style.cssText='width:58px;height:58px;border-radius:50%;margin:0 auto 8px;border:1px solid rgba(212,175,55,.6);box-shadow:0 8px 24px rgba(0,0,0,.45);background:'+c[1];var nm=document.createElement('div');nm.textContent=c[0];nm.style.cssText='font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85';it.appendChild(cir);it.appendChild(nm);strip.appendChild(it);});best.appendChild(strip);}},700);
+//]]></script><script>//<![CDATA[
+setInterval(function(){if(location.pathname.indexOf('style-matrix')===-1)return;var m=document.getElementById('ap-main');if(!m||m.querySelector('.ap-result-swatches'))return;var best=null;m.querySelectorAll('*').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(/Palette:\s*Ivory Noir/.test(t)&&t.length<500&&t.length>80&&(!best||t.length<best.textContent.replace(/\s+/g,' ').trim().length))best=e;});if(!best)return;best.style.cssText='display:block;background:rgba(255,255,255,.025);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:22px;margin:18px 0;line-height:1.65';var cols=[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']];var strip=document.createElement('div');strip.className='ap-result-swatches';strip.style.cssText='display:flex;gap:18px;flex-wrap:wrap;margin-top:18px';cols.forEach(function(c){var it=document.createElement('div');it.style.cssText='text-align:center;width:72px';var cir=document.createElement('div');cir.style.cssText='width:58px;height:58px;border-radius:50%;margin:0 auto 8px;border:1px solid rgba(212,175,55,.6);background:'+c[1];var nm=document.createElement('div');nm.textContent=c[0];nm.style.cssText='font-size:.68rem;letter-spacing:.12em;text-transform:uppercase';it.appendChild(cir);it.appendChild(nm);strip.appendChild(it);});best.appendChild(strip);},700);
+//]]></script><script>//<![CDATA[
+setInterval(function(){if(location.pathname.indexOf('style-matrix')===-1)return;var m=document.getElementById('ap-main');if(!m||m.querySelector('.ap-result-swatches'))return;var best=null;m.querySelectorAll('*').forEach(function(e){var t=(e.textContent||'').replace(/\s+/g,' ').trim();if(/Palette:\s*Ivory Noir/.test(t)&&t.length<500&&t.length>80&&(!best||t.length<best.textContent.replace(/\s+/g,' ').trim().length))best=e;});if(!best)return;best.style.cssText='display:block;background:rgba(255,255,255,.025);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:22px;margin:18px 0;line-height:1.65';var cols=[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']];var strip=document.createElement('div');strip.className='ap-result-swatches';strip.style.cssText='display:flex;gap:18px;flex-wrap:wrap;margin-top:18px';cols.forEach(function(c){var it=document.createElement('div');it.style.cssText='text-align:center;width:72px';var cir=document.createElement('div');cir.style.cssText='width:58px;height:58px;border-radius:50%;margin:0 auto 8px;border:1px solid rgba(212,175,55,.6);background:'+c[1];var nm=document.createElement('div');nm.textContent=c[0];nm.style.cssText='font-size:.68rem;letter-spacing:.12em;text-transform:uppercase';it.appendChild(cir);it.appendChild(nm);strip.appendChild(it);});best.appendChild(strip);},700);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m)return;var w=document.createTreeWalker(m,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=n.nodeValue;var o=v;v=v.replace(/\b\d+\s+of\s+\d+\b/g,'');v=v.replace(/\b\d+\s+of\b/g,'');v=v.replace(/\s*[—-]\s*entries\b/g,'');v=v.replace(/Names only;[^.]*provenance[^.]*\./g,'Open one at a time.');v=v.replace(/A–D grade and provenance hallmark inside/g,'');v=v.replace(/provenance hallmark/g,'');if(v!==o)n.nodeValue=v;}var path=location.pathname;if(path.indexOf('style-matrix')>-1){if(m.textContent.indexOf('Ivory Noir')>-1){if(!m.querySelector('.ap-sw2')){var btn=null;m.querySelectorAll('button').forEach(function(b){if(b.textContent.indexOf('BUILD MY LOOK')>-1)btn=b;});if(btn){var cols=[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']];var strip=document.createElement('div');strip.className='ap-sw2';strip.style.cssText='display:flex;gap:18px;flex-wrap:wrap;margin:20px 0;padding:20px;border:1px solid rgba(212,175,55,.45);border-radius:16px;background:rgba(255,255,255,.025)';cols.forEach(function(c){var it=document.createElement('div');it.style.cssText='text-align:center;width:76px';var cir=document.createElement('div');cir.style.cssText='width:60px;height:60px;border-radius:50%;margin:0 auto 8px;border:1px solid rgba(212,175,55,.65);background:'+c[1];var nm=document.createElement('div');nm.textContent=c[0];nm.style.cssText='font-size:.68rem;letter-spacing:.12em;text-transform:uppercase';it.appendChild(cir);it.appendChild(nm);strip.appendChild(it);});btn.parentNode.insertBefore(strip,btn.nextSibling);}}}}}if(path.indexOf('skin-architect')>-1){m.querySelectorAll('li').forEach(function(li){var t=li.textContent;if(t.indexOf('AM 1')>-1){var ol=li.parentNode;if(ol.previousElementSibling){if(ol.previousElementSibling.className!=='ap-morning'){var h=document.createElement('div');h.className='ap-morning';h.textContent='Morning — AM';h.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.8rem;color:#e8c766;margin:24px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';ol.parentNode.insertBefore(h,ol);}}}if(t.indexOf('PM 1')>-1){if(li.previousElementSibling){if(li.previousElementSibling.className!=='ap-evening'){var h2=document.createElement('div');h2.className='ap-evening';h2.textContent='Evening — PM';h2.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.8rem;color:#e8c766;margin:24px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';li.parentNode.insertBefore(h2,li);}}}});}if(path.indexOf('coach-ultra')>-1){m.querySelectorAll('div,section,output,article').forEach(function(e){var t=e.textContent;if(t.indexOf('Upper Lower')>-1){if(t.length<4000){e.style.setProperty('display','block','important');var p=e.parentElement;while(p){if(p===m)break;p.style.setProperty('display','block','important');p=p.parentElement;}}}});}},500);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var m=document.getElementById('ap-main');if(!m)return;var w=document.createTreeWalker(m,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=n.nodeValue;var o=v;v=v.replace(/\b\d+\s+of\s+\d+\b/g,'');v=v.replace(/\b\d+\s+of\b/g,'');v=v.replace(/\s*[—-]\s*entries\b/g,'');v=v.replace(/Names only;[^.]*provenance[^.]*\./g,'Open one at a time.');v=v.replace(/A–D grade and provenance hallmark inside/g,'');v=v.replace(/provenance hallmark/g,'');if(v!==o)n.nodeValue=v;}var path=location.pathname;if(path.indexOf('style-matrix')>-1){if(m.textContent.indexOf('Ivory Noir')>-1){if(!m.querySelector('.ap-sw2')){var btn=null;m.querySelectorAll('button').forEach(function(b){if(b.textContent.indexOf('BUILD MY LOOK')>-1)btn=b;});if(btn){var cols=[['Ivory','#F5EFE0'],['Flat black','#111111'],['Antique gold','#C9A227'],['Bronze taupe','#6B5B3E']];var strip=document.createElement('div');strip.className='ap-sw2';strip.style.cssText='display:flex;gap:18px;flex-wrap:wrap;margin:20px 0;padding:20px;border:1px solid rgba(212,175,55,.45);border-radius:16px;background:rgba(255,255,255,.025)';cols.forEach(function(c){var it=document.createElement('div');it.style.cssText='text-align:center;width:76px';var cir=document.createElement('div');cir.style.cssText='width:60px;height:60px;border-radius:50%;margin:0 auto 8px;border:1px solid rgba(212,175,55,.65);background:'+c[1];var nm=document.createElement('div');nm.textContent=c[0];nm.style.cssText='font-size:.68rem;letter-spacing:.12em;text-transform:uppercase';it.appendChild(cir);it.appendChild(nm);strip.appendChild(it);});btn.parentNode.insertBefore(strip,btn.nextSibling);}}}}}if(path.indexOf('skin-architect')>-1){m.querySelectorAll('li').forEach(function(li){var t=li.textContent;if(t.indexOf('AM 1')>-1){var ol=li.parentNode;if(ol.previousElementSibling){if(ol.previousElementSibling.className!=='ap-morning'){var h=document.createElement('div');h.className='ap-morning';h.textContent='Morning — AM';h.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.8rem;color:#e8c766;margin:24px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';ol.parentNode.insertBefore(h,ol);}}}if(t.indexOf('PM 1')>-1){if(li.previousElementSibling){if(li.previousElementSibling.className!=='ap-evening'){var h2=document.createElement('div');h2.className='ap-evening';h2.textContent='Evening — PM';h2.style.cssText='font-family:Cormorant Garamond,Georgia,serif;font-size:1.8rem;color:#e8c766;margin:24px 0 10px;padding-bottom:8px;border-bottom:1px solid rgba(212,175,55,.4)';li.parentNode.insertBefore(h2,li);}}}});}if(path.indexOf('coach-ultra')>-1){m.querySelectorAll('div,section,output,article').forEach(function(e){var t=e.textContent;if(t.indexOf('Upper Lower')>-1){if(t.length<4000){e.style.setProperty('display','block','important');var p=e.parentElement;while(p){if(p===m)break;p.style.setProperty('display','block','important');p=p.parentElement;}}}});}},500);
+//]]></script><script>//<![CDATA[
+setInterval(function(){var dead=['dark-'];var x=['steps-calories','one-rep-max','water-intake','sleep-debt','caffeine-calculator','protein-per-kg','caption-thumbnail','the-cafe-protein-study','aesthetics.html','vitals-check','studio.html','blog-page','medical-encoders','dark-psychology'];document.querySelectorAll('a').forEach(function(a){var h=a.href||'';dead.forEach(function(d){if(h.indexOf(d)>-1)a.style.display='none';});});document.querySelectorAll('nav').forEach(function(n){if(n.textContent.indexOf('FREE CALCULATORS')>-1)n.style.display='none';});var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=n.nodeValue;var o=v;v=v.split('Personal Guidance. Real Experience. Proven Results.').join('Personal Guidance. Real Experience.');v=v.split('Proven Results.').join('');v=v.split('Gold List rule:').join('Rule:');v=v.split('Gold List').join('Essentials');v=v.split('Last reviewed 21 December 2026').join('');v=v.split('deterministic').join('fixed');v=v.split(' Ultra').join('');v=v.split('Ultra tools').join('Tools');v=v.split('Deterministic').join('Fixed');v=v.split(' Ultra').join('');if(v.trim()==='Ultra')v='';if(v!==o)n.nodeValue=v;}document.querySelectorAll('.ap-lux-grade').forEach(function(e){e.style.display='none';});document.querySelectorAll('.apcoach-out').forEach(function(e){e.style.display='none';});if(location.pathname==='/'||location.pathname===''){document.querySelectorAll('main article').forEach(function(a){if(/Hypothyroidism|Acidity and GERD|Fatty Liver/.test(a.textContent))a.style.display='nv=v.split(' Ultra').join('');v=v.split('Ultra tools').join('Tools');one';});document.querySelectorAll('h2,p,a').forEach(function(e){var t=e.textContent;if(t.indexOf('Four suites')>-1||t.indexOf('Creator, Body Lab')>-1||t.indexOf('EBOOKS')>-1||t.indexOf('GET THE COMPLETE BUNDLE')>-1||t.indexOf('The AestheticPros Ebooks')>-1)e.style.display='none';});}if(location.pathname.indexOf('tools-tdee')>-1){var art=document.querySelector('article');if(art){if(!art.querySelector('.ap-tools-cards')){var tools=[['Skin Architect'''''''''''''','Routine builder and skin library','/p/skin-architect-ultra.html'],['Style Matrix','Look builder, palettes and outfits','/p/style-matrix-ultra.html'],['Cafe Protein Ultra','High-protein cafe orders','/p/cafe-protein-ultra.html'],['Coach Ultra','Split builder and exercise library','/p/coach-ultra.html'],['Body Lab Ultra','Proportions, BMI and body library','/p/body-lab-ultra.html'],['Aura Ultra','Presence and wellbeing missions','/p/aura-ultra.html']];var calcs=[['TDEE Calculator','Calories for your goal','/p/tdee-calculator-india-doctor-explained.html'],['BMI Calculator','Body mass index, explained','/p/bmi-calculator-india-doctor-explained.html'],['Medical Encyclopedia','Clinician-reviewed entries','/p/medical-encyclopedia-z.html'],['Start Here','Guides and hubs','/p/start-here-aestheticpros-editorial.html']];function card(x){return '<a href="'+x[2]+'" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 6px;border-bottom:1px solid rgba(212,175,55,.25);color:#f5eeda;text-decoration:none"><span><span style="display:block;font-family:Cormorant Garamond,Georgia,serif;font-size:1.5rem">'+x[0]+'</span><span style="display:block;opacity:.75;font-size:.95rem;margin-top:4px">'+x[1]+'</span></span><span style="color:#e8c766;font-size:1.4rem">›</span></a>';}art.innerHTML='<h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:3rem;margin:0 0 8px">Tools</h1><div class="ap-tools-cards">'+tools.map(card).join('')+'<h2 style="font-family:Cormorant Garamond,Georgia,serif;color:#e8c766;margin:28px 0 4px">Calculators</h2>'+calcs.map(card).join('')+'</div>';}}}},600);
+(function(){if(location.pathname!=='/'&&location.pathname!=='')return;function init(){return;var audio=document.querySelector('audio');if(!audio){audio=document.createElement('audio');audio.loop=true;audio.preload='none';document.body.appendChild(audio);}audio.volume=0.3;var box=document.createElement('div');box.className='ap-music';box.style.cssText='position:fixed;left:18px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:10px;background:transparent;border:none;padding:0';var btn=document.createElement('button');btn.type='button';btn.setAttribute('aria-label','Play Floating Garden');btn.textContent='♪';btn.style.cssText='width:48px;height:48px;border-radius:50%;border:1px solid #d4af37;background:#111;color:#e8c766;font-size:20px;cursor:pointer';var lab=document.createElement('span');lab.textContent='Floating Garden';lab.style.cssText='color:#f5eeda;font-size:.85rem;letter-spacing:.04em';var slider=document.createElement('input');slider.type='range';slider.min='0';slider.max='100';slider.value='30';slider.setAttribute('aria-label','Music volume');slider.style.cssText='width:84px;accent-color:#d4af37';slider.addEventListener('input',function(){audio.volume=slider.value/100;});btn.addEventListener('click',function(){if(audio.paused){audio.play();btn.textContent='❚❚';btn.setAttribute('aria-label','Pause Floating Garden');}else{audio.pause();btn.textContent='♪';btn.setAttribute('aria-label','Play Floating Garden');}});box.appendChild(btn);box.appendChild(lab);box.appendChild(slider);document.body.appendChild(box);document.querySelectorAll('button').forEach(function(b){if(b!==btn){if((b.getAttribute('aria-label')||'').indexOf('music')>-1)b.style.display='none';}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
+//]]></script><script>//<![CDATA[
+setInterval(function(){var dead=['steps-calories','one-rep-max','water-intake','sleep-debt','caffeine-calculator','protein-per-kg','caption-thumbnail','the-cafe-protein-study','aesthetics.html','vitals-check','studio.html','blog-page','medical-encoders','dark-psychology'];document.querySelectorAll('a').forEach(function(a){var h=a.href||'';dead.forEach(function(d){if(h.indexOf(d)>-1)a.style.display='none';});});document.querySelectorAll('nav').forEach(function(n){if(n.textContent.indexOf('FREE CALCULATORS')>-1)n.style.display='none';});var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=n.nodeValue;var o=v;v=v.split('Personal Guidance. Real Experience. Proven Results.').join('Personal Guidance. Real Experience.');v=v.split('Proven Results.').join('');v=v.split('Gold List rule:').join('Rule:');v=v.split('Gold List').join('Essentials');v=v.split('Last reviewed 21 December 2026').join('');v=v.split('deterministic').join('fixed');v=v.split('Deterministic').join('Fixed');v=v.split(' Ultra').join('');v=v.split('Ultra tools').join('Tools');if(v!==o)n.nodeValue=v;}document.querySelectorAll('.ap-lux-grade').forEach(function(e){e.style.display='none';});document.querySelectorAll('.apcoach-out').forEach(function(e){e.style.display='none';});if(location.pathname==='/'||location.pathname===''){document.querySelectorAll('main article').forEach(function(a){if(/Hypothyroidism|Acidity and GERD|Fatty Liver/.test(a.textContent))a.style.display='none';});document.querySelectorAll('h2,p,a').forEach(function(e){var t=e.textContent;if(t.indexOf('Four suites')>-1||t.indexOf('Creator, Body Lab')>-1||t.indexOf('EBOOKS')>-1||t.indexOf('GET THE COMPLETE BUNDLE')>-1||t.indexOf('The AestheticPros Ebooks')>-1)e.style.display='none';});}if(location.pathname.indexOf('tools-tdee')>-1){var art=document.querySelector('article');if(art){if(!art.querySelector('.ap-tools-cards')){var tools=[['Skin Architect Ultra','Routine builder and skin library','/p/skin-architect-ultra.html'],['Style Matrix Ultra','Look builder, palettes and outfits','/p/style-matrix-ultra.html'],['Cafe Protein Ultra','High-protein cafe orders','/p/cafe-protein-ultra.html'],['Coach Ultra','Split builder and exercise library','/p/coach-ultra.html'],['Body Lab Ultra','Proportions, BMI and body library','/p/body-lab-ultra.html'],['Aura Ultra','Presence and wellbeing missions','/p/aura-ultra.html']];var calcs=[['TDEE Calculator','Calories for your goal','/p/tdee-calculator-india-doctor-explained.html'],['BMI Calculator','Body mass index, explained','/p/bmi-calculator-india-doctor-explained.html'],['Medical Encyclopedia','Clinician-reviewed entries','/p/medical-encyclopedia-z.html'],['Start Here','Guides and hubs','/p/start-here-aestheticpros-editorial.html']];function card(x){return '<a href="'+x[2]+'" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 6px;border-bottom:1px solid rgba(212,175,55,.25);color:#f5eeda;text-decoration:none"><span><span style="display:block;font-family:Cormorant Garamond,Georgia,serif;font-size:1.5rem">'+x[0]+'</span><span style="display:block;opacity:.75;font-size:.95rem;margin-top:4px">'+x[1]+'</span></span><span style="color:#e8c766;font-size:1.4rem">›</span></a>';}art.innerHTML='<h1 style="font-family:Cormorant Garamond,Georgia,serif;font-size:3rem;margin:0 0 8px">Tools</h1><div class="ap-tools-cards">'+tools.map(card).join('')+'<h2 style="font-family:Cormorant Garamond,Georgia,serif;color:#e8c766;margin:28px 0 4px">Calculators</h2>'+calcs.map(card).join('')+'</div>';}}}},600);
+(function(){if(location.pathname!=='/'&&location.pathname!=='')return;function init(){return;var audio=document.querySelector('audio');if(!audio){audio=document.createElement('audio');audio.loop=true;audio.preload='none';document.body.appendChild(audio);}audio.volume=0.3;var box=document.createElement('div');box.className='ap-music';box.style.cssText='position:fixed;left:18px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:10px;background:transparent;border:none;padding:0';var btn=document.createElement('button');btn.type='button';btn.setAttribute('aria-label','Play Floating Garden');btn.textContent='♪';btn.style.cssText='width:48px;height:48px;border-radius:50%;border:1px solid #d4af37;background:#111;color:#e8c766;font-size:20px;cursor:pointer';var lab=document.createElement('span');lab.textContent='Floating Garden';lab.style.cssText='color:#f5eeda;font-size:.85rem;letter-spacing:.04em';var slider=document.createElement('input');slider.type='range';slider.min='0';slider.max='100';slider.value='30';slider.setAttribute('aria-label','Music volume');slider.style.cssText='width:84px;accent-color:#d4af37';slider.addEventListener('input',function(){audio.volume=slider.value/100;});btn.addEventListener('click',function(){if(audio.paused){audio.play();btn.textContent='❚❚';btn.setAttribute('aria-label','Pause Floating Garden');}else{audio.pause();btn.textContent='♪';btn.setAttribute('aria-label','Play Floating Garden');}});box.appendChild(btn);slider.style.display='none';box.appendChild(slider);document.body.appendChild(box);document.querySelectorAll('button').forEach(function(b){if(b!==btn){if((b.getAttribute('aria-label')||'').indexOf('music')>-1)b.style.display='none';}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
+//]]></script><script>//<![CDATA[
+setInterval(function(){if(location.pathname!=='/')return;return;var audio=document.querySelector('audio');if(!audio)return;audio.volume=0.3;var box=document.createElement('div');box.className='ap-music';box.style.cssText='position:fixed;left:70px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:10px;background:rgba(10,10,10,.88);border:1px solid rgba(212,175,55,.55);border-radius:999px;padding:10px 16px;color:#f5eeda;font-size:.85rem';var lab=document.createElement('span');lab.textContent='Floating Garden';var slider=document.createElement('input');slider.type='range';slider.min='0';slider.max='100';slider.value='30';slider.setAttribute('aria-label','Music volume');slider.style.cssText='width:84px;accent-color:#d4af37';slider.addEventListener('input',function(){audio.volume=slider.value/100;});box.appendChild(lab);box.appendChild(slider);document.body.appendChild(box);},800);
+//]]></script><script>//<![CDATA[
+setInterval(function(){if(location.pathname!=='/')return;return;var audio=document.querySelector('audio');if(!audio)return;audio.volume=0.3;var box=document.createElement('div');box.className='ap-music2';box.style.cssText='position:fixed;left:70px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:10px;background:rgba(10,10,10,.88);border:1px solid rgba(212,175,55,.55);border-radius:999px;padding:10px 16px;color:#f5eeda;font-size:.85rem';var lab=document.createElement('span');lab.textContent='Floating Garden';var slider=document.createElement('input');slider.type='range';slider.min='0';slider.max='100';slider.value='30';slider.setAttribute('aria-label','Music volume');slider.style.cssText='width:84px;accent-color:#d4af37';slider.addEventListener('input',function(){audio.volume=slider.value/100;});box.appendChild(lab);box.appendChild(slider);document.body.appendChild(box);},800);
+//]]></script><script>//<![CDATA[var s=document.createElement('input');s.type='range';s.value=30;s.setAttribute('aria-label','Music volume');s.style.cssText='position:fixed;left:76px;bottom:34px;width:84px;display:block;z-index:1003;accent-color:#d4af37';var h;window.showSliderX=function(){s.style.display='block';clearTimeout(h);h=setTimeout(function(){s.style.display='none'},3000)};s.oninput=function(){if(window.apGain)window.apGain.gain.value=s.value/100*0.13;showSlider()};document.body.appendChild(s);//]]></script></html>
