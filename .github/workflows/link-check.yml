@@ -1,0 +1,23 @@
+name: Site link and SEO check
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Broken-link check (live site)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --accept 200,403,429 https://aestheticpros.blogspot.com/
+          fail: false
+      - name: SEO basics (title, description, sitemap, robots)
+        run: |
+          curl -s https://aestheticpros.blogspot.com/ -o home.html
+          grep -oi "<title>[^<]*</title>" home.html | head -1
+          grep -oi 'name="description"[^>]*' home.html | head -1 || echo "no meta description"
+          curl -sI https://aestheticpros.blogspot.com/sitemap.xml | head -1
+          curl -sI https://aestheticpros.blogspot.com/robots.txt | head -1
