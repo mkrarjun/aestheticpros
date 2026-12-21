@@ -1,5 +1,5 @@
 (function () {
-  function clean() {
+  function clean() { if(!document.getElementById('ap-btn-fix')){var st=document.createElement('style');st.id='ap-btn-fix';st.textContent='a[style*="border-radius:999px"],a[style*="border-radius: 999px"],a[style*="background:#d4af37"],a[style*="background: #d4af37"],a[style*="background:linear-gradient(135deg,#f3d27a"],a[style*="background: linear-gradient(135deg, #f3d27a"]{display:inline-flex!important;align-items:center;justify-content:center;text-align:center!important;max-width:100%;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;line-height:1.35;vertical-align:middle} @media(max-width:640px){a[style*="border-radius:999px"],a[style*="border-radius: 999px"]{display:flex!important;width:100%;margin-left:0!important;margin-right:0!important}}';document.head.appendChild(st);}
     document.querySelectorAll('input[placeholder]').forEach(function (i) {
       if (i.placeholder.indexOf('Ultra') > -1) i.placeholder = i.placeholder.split(' Ultra').join(''); var al = i.getAttribute('aria-label'); if (al && al.indexOf('Ultra') > -1) i.setAttribute('aria-label', al.split(' Ultra').join(''));
     });
@@ -21,12 +21,12 @@
         if (dup && el.querySelectorAll('section,div').length < 40) el.style.display = 'none';
       }
     });
-    document.querySelectorAll('img').forEach(function(im){ if(/arjun-doctor-about/.test(im.src) && !/jsdelivr/.test(im.src)){ im.src='https://cdn.jsdelivr.net/gh/mkrarjun/aestheticpros@main/assets/arjun-doctor-about.jpg'; im.className='ap-doctor-photo'; im.style.cssText='display:block;max-width:100%;height:auto;margin:24px auto;border-radius:16px'; } }); if (/\/p\/about/.test(location.pathname) && !document.querySelector('img.ap-doctor-photo')) {
+    document.querySelectorAll('img').forEach(function(im){ if(/arjun-doctor-about/.test(im.src) && !/jsdelivr/.test(im.src)){ im.src='https://cdn.jsdelivr.net/gh/mkrarjun/aestheticpros@main/assets/arjun-doctor-about-closeup2.jpg'; im.className='ap-doctor-photo'; im.style.cssText='display:block;max-width:100%;height:auto;margin:24px auto;border-radius:16px'; } }); if (/\/p\/about/.test(location.pathname) && !document.querySelector('img.ap-doctor-photo')) {
       if (/\/p\/about/.test(location.pathname) && !document.querySelector('img.ap-doctor-photo')) { var h1 = document.querySelector('article h1, main h1');
       if (h1) {
         var photo = document.createElement('img');
         photo.className = 'ap-doctor-photo';
-        photo.src = 'https://cdn.jsdelivr.net/gh/mkrarjun/aestheticpros@main/assets/arjun-doctor-about.jpg';
+        photo.src = 'https://cdn.jsdelivr.net/gh/mkrarjun/aestheticpros@main/assets/arjun-doctor-about-closeup2.jpg';
         photo.alt = 'Arjun, doctor and founder of AestheticPros';
         photo.style.cssText = 'display:block;max-width:100%;height:auto;margin:24px auto;border-radius:16px';
         h1.parentNode.insertBefore(photo, h1.nextSibling);
