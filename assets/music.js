@@ -9,6 +9,25 @@
         var p = a.closest('p');
         if (p) p.style.display = 'none'; else a.style.display = 'none';
       }
+      if (/telegram|t\.me/i.test(a.href + ' ' + t)) a.href = 'https://t.me/ARJUN_MKR';
+      if (/arjun\.mkr_/i.test(a.href)) a.href = 'https://www.instagram.com/aestheticpros_/';
+    });
+    document.querySelectorAll('section,div').forEach(function (el) {
+      var tx = el.textContent || '';
+      if (tx.length < 5000 && /(ORIGINAL ABOUT|ORIGINAL CONTACT|Earlier original)/.test(tx)) {
+        var heads = el.querySelectorAll('h2,h3,h4');
+        var dup = false;
+        heads.forEach(function (hd) { if (/original|Earlier original/i.test(hd.textContent) || /Contact AestheticPros|About Arjun/.test(hd.textContent)) dup = true; });
+        if (dup && el.querySelectorAll('section,div').length < 40) el.style.display = 'none';
+      }
+    });
+    document.querySelectorAll('img[src*="arjun-doctor-about"]').forEach(function (img) {
+      img.style.display = 'block';
+      img.style.maxWidth = '100%';
+      img.style.height = 'auto';
+      img.style.margin = '0 auto';
+      img.style.borderRadius = '16px';
+      if (img.parentElement) img.parentElement.style.display = 'block';
     });
     var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     var n;
@@ -18,6 +37,12 @@
       v = v.split('Ultra tools').join('Tools');
       v = v.split('Ultra library').join('library');
       v = v.split(' Ultra').join('');
+      v = v.split('creator tools').join('tools');
+      v = v.split('Creator Studio').join('Coach');
+      v = v.split('PRIME, ').join('');
+      v = v.split('@arjun_mkr').join('@ARJUN_MKR');
+      v = v.split('@arjun.mkr_').join('@aestheticpros_');
+      v = v.split(' Proven Results.').join('');
       if (v !== o) n.nodeValue = v;
     }
   }
