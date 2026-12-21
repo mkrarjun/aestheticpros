@@ -14,15 +14,15 @@
     });
     document.querySelectorAll('section,div').forEach(function (el) {
       var tx = el.textContent || '';
-      if (tx.length < 2600 && /(ORIGINAL ABOUT|ORIGINAL CONTACT|Earlier original)/.test(tx) && !/How to reach us|About the author/.test(tx)) {
+      if (tx.length < 9000 && /(ORIGINAL ABOUT|ORIGINAL CONTACT|Earlier original)/.test(tx) && !/How to reach us|About the author/.test(tx)) {
         var heads = el.querySelectorAll('h2,h3,h4');
         var dup = false;
         heads.forEach(function (hd) { if (/original|Earlier original/i.test(hd.textContent) || /Contact AestheticPros|About Arjun/.test(hd.textContent)) dup = true; });
         if (dup && el.querySelectorAll('section,div').length < 40) el.style.display = 'none';
       }
     });
-    if (/\/p\/about/.test(location.pathname) && !document.querySelector('img.ap-doctor-photo')) {
-      var h1 = document.querySelector('article h1, main h1');
+    document.querySelectorAll('img').forEach(function(im){ if(/arjun-doctor-about/.test(im.src) && !/jsdelivr/.test(im.src)){ im.src='https://cdn.jsdelivr.net/gh/mkrarjun/aestheticpros@main/assets/arjun-doctor-about.jpg'; im.className='ap-doctor-photo'; im.style.cssText='display:block;max-width:100%;height:auto;margin:24px auto;border-radius:16px'; } }); if (/\/p\/about/.test(location.pathname) && !document.querySelector('img.ap-doctor-photo')) {
+      if (/\/p\/about/.test(location.pathname) && !document.querySelector('img.ap-doctor-photo')) { var h1 = document.querySelector('article h1, main h1');
       if (h1) {
         var photo = document.createElement('img');
         photo.className = 'ap-doctor-photo';
