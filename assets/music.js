@@ -1,7 +1,7 @@
 (function () {
   function clean() {
     document.querySelectorAll('input[placeholder]').forEach(function (i) {
-      if (i.placeholder.indexOf('Ultra') > -1) i.placeholder = i.placeholder.split(' Ultra').join('');
+      if (i.placeholder.indexOf('Ultra') > -1) i.placeholder = i.placeholder.split(' Ultra').join(''); var al = i.getAttribute('aria-label'); if (al && al.indexOf('Ultra') > -1) i.setAttribute('aria-label', al.split(' Ultra').join(''));
     });
     document.querySelectorAll('a').forEach(function (a) {
       var t = a.textContent.trim();
@@ -47,7 +47,7 @@
       v = v.split('PRIME, ').join('');
       v = v.split('@arjun_mkr').join('@ARJUN_MKR');
       v = v.split('@arjun.mkr_').join('@aestheticpros_');
-      v = v.split(' Proven Results.').join('');
+      v = v.split(' Proven Results.').join(''); v = v.split('326 entries, each with').join('Each entry carries'); v = v.split('326 of 326 entries').join(''); v = v.split('All (326)').join('All'); v = v.split('Library — 326 entries').join('Library'); v = v.split('Myth Library — 24 myths').join('Myth Library'); v = v.split('the 326 library entries').join('the library entries'); v = v.split('50 of 326 entries carry a gate.').join('Some entries carry a gate.'); v = v.split(' (109)').join(''); v = v.split(' (41)').join(''); v = v.split(' (76)').join(''); v = v.split(' (61)').join(''); v = v.split(' (39)').join('');
       if (v !== o) n.nodeValue = v;
     }
   }
