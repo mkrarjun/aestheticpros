@@ -26,7 +26,7 @@
       if (h1) {
         var photo = document.createElement('img');
         photo.className = 'ap-doctor-photo';
-        photo.src = 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcS5U7Np7uMAygMECdwwy00ztDHL2hInsy-13KMmAmSsh9zIQlL8kd0VlgY84ey8DNUe-3Vya6p0SUciH3V60muz7P2BsInLhwiRH05gU-41IwYb8B4LKiY6mSTOQj1M1Daqph8ZhPm9s-4Rff0mekNRooyzZDKRD9b3LSaouJgYeB4hz2BA7wm8/w800/arjun-doctor-about.jpg';
+        photo.src = 'https://cdn.jsdelivr.net/gh/mkrarjun/aestheticpros@main/assets/arjun-doctor-about.jpg';
         photo.alt = 'Arjun, doctor and founder of AestheticPros';
         photo.style.cssText = 'display:block;max-width:100%;height:auto;margin:24px auto;border-radius:16px';
         h1.parentNode.insertBefore(photo, h1.nextSibling);
