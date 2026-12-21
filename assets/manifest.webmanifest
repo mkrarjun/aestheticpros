@@ -1,0 +1,11 @@
+{
+  "name": "AestheticPros",
+  "short_name": "AestheticPros",
+  "description": "Personal Guidance. Real Experience.",
+  "start_url": "https://aestheticpros.blogspot.com/",
+  "scope": "https://aestheticpros.blogspot.com/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": []
+}
