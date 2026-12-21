@@ -14,26 +14,31 @@
     });
     document.querySelectorAll('section,div').forEach(function (el) {
       var tx = el.textContent || '';
-      if (tx.length < 5000 && /(ORIGINAL ABOUT|ORIGINAL CONTACT|Earlier original)/.test(tx)) {
+      if (tx.length < 2600 && /(ORIGINAL ABOUT|ORIGINAL CONTACT|Earlier original)/.test(tx) && !/How to reach us|About the author/.test(tx)) {
         var heads = el.querySelectorAll('h2,h3,h4');
         var dup = false;
         heads.forEach(function (hd) { if (/original|Earlier original/i.test(hd.textContent) || /Contact AestheticPros|About Arjun/.test(hd.textContent)) dup = true; });
         if (dup && el.querySelectorAll('section,div').length < 40) el.style.display = 'none';
       }
     });
-    document.querySelectorAll('img[src*="arjun-doctor-about"]').forEach(function (img) {
-      img.style.display = 'block';
-      img.style.maxWidth = '100%';
-      img.style.height = 'auto';
-      img.style.margin = '0 auto';
-      img.style.borderRadius = '16px';
-      if (img.parentElement) img.parentElement.style.display = 'block';
-    });
+    if (/\/p\/about/.test(location.pathname) && !document.querySelector('img.ap-doctor-photo')) {
+      var h1 = document.querySelector('article h1, main h1');
+      if (h1) {
+        var photo = document.createElement('img');
+        photo.className = 'ap-doctor-photo';
+        photo.src = 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcS5U7Np7uMAygMECdwwy00ztDHL2hInsy-13KMmAmSsh9zIQlL8kd0VlgY84ey8DNUe-3Vya6p0SUciH3V60muz7P2BsInLhwiRH05gU-41IwYb8B4LKiY6mSTOQj1M1Daqph8ZhPm9s-4Rff0mekNRooyzZDKRD9b3LSaouJgYeB4hz2BA7wm8/w800/arjun-doctor-about.jpg';
+        photo.alt = 'Arjun, doctor and founder of AestheticPros';
+        photo.style.cssText = 'display:block;max-width:100%;height:auto;margin:24px auto;border-radius:16px';
+        h1.parentNode.insertBefore(photo, h1.nextSibling);
+      }
+    }
     var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     var n;
     while ((n = w.nextNode())) {
       var v = n.nodeValue, o = v;
-      var map = {'Chest':'Chest acne','Comedonal':'Comedonal acne','Hormonal-pattern':'Hormonal-pattern acne','Inflammatory':'Inflammatory acne','Nodulocystic':'Nodulocystic acne','Routine \u2014 hair, curly/':'Routine \u2014 hair, curly/dry','Routine \u2014 scalp,':'Routine \u2014 scalp, dandruff/oily','Scrubbing harder clears':'Scrubbing harder clears acne','Drinking extra water alone clears':'Drinking extra water alone clears acne','Makeup is the cause of all':'Makeup is the cause of all acne'};       if (map[v.trim()]) v = map[v.trim()];       if (v.trim() === 'Ultra') v = '';
+      var map = {'Chest':'Chest acne','Chest \u203a':'Chest acne \u203a','Comedonal':'Comedonal acne','Hormonal-pattern':'Hormonal-pattern acne','Inflammatory':'Inflammatory acne','Nodulocystic':'Nodulocystic acne','Routine \u2014 hair, curly/':'Routine \u2014 hair, curly/dry','Routine \u2014 scalp,':'Routine \u2014 scalp, dandruff/oily','Scrubbing harder clears':'Scrubbing harder clears acne','Drinking extra water alone clears':'Drinking extra water alone clears acne','Makeup is the cause of all':'Makeup is the cause of all acne'};
+      if (map[v.trim()]) v = map[v.trim()];
+      if (v.trim() === 'Ultra') v = '';
       v = v.split('Ultra tools').join('Tools');
       v = v.split('Ultra library').join('library');
       v = v.split(' Ultra').join('');
