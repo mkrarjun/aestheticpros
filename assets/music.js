@@ -1,4 +1,26 @@
 (function () {
+  function clean() {
+    document.querySelectorAll('input[placeholder]').forEach(function (i) {
+      if (i.placeholder.indexOf('Ultra') > -1) i.placeholder = i.placeholder.split(' Ultra').join('');
+    });
+    document.querySelectorAll('a').forEach(function (a) {
+      var t = a.textContent.trim();
+      if (/original Skin Architect/i.test(t)) {
+        var p = a.closest('p');
+        if (p) p.style.display = 'none'; else a.style.display = 'none';
+      }
+    });
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var n;
+    while ((n = w.nextNode())) {
+      var v = n.nodeValue, o = v;
+      if (v.trim() === 'Ultra') v = '';
+      v = v.split('Ultra tools').join('Tools');
+      v = v.split('Ultra library').join('library');
+      v = v.split(' Ultra').join('');
+      if (v !== o) n.nodeValue = v;
+    }
+  }
   function init() {
     var footer = document.querySelector('.ap-footer');
     if (footer && !footer.querySelector('.ap-social')) {
@@ -7,6 +29,8 @@
       s.innerHTML = '<a href="https://www.instagram.com/aestheticpros_/" target="_blank" rel="noopener" aria-label="Instagram">INSTAGRAM</a><a href="mailto:arjunaesthetic.official@gmail.com" aria-label="Email">EMAIL</a>';
       footer.appendChild(s);
     }
+    clean();
+    setInterval(clean, 800);
     if (document.querySelector('.ap-music-btn')) return;
     var b = document.createElement('button');
     b.className = 'ap-music-btn';
