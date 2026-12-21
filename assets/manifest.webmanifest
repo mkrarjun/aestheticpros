@@ -5,7 +5,20 @@
   "start_url": "https://aestheticpros.blogspot.com/",
   "scope": "https://aestheticpros.blogspot.com/",
   "display": "standalone",
-  "background_color": "#0a0a0a",
-  "theme_color": "#0a0a0a",
-  "icons": []
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi92dUhoJdGkF9bjru0dfZ7y_9x619fZLAX2hrHaG4jA4eX-ZpiCpIYHhr07W8cQ6uGKgukfd6-PYKqHuU962sCszXtgNpBprEo46mhyvVtJ5iJ6R0sWJ6Hk6aGWlYpnctDof5yZEC_bXE06dBZewU4KYfcIHnAUoUOYdJPKaJdA-LsIRQvKFa9fJ0/w800/aestheticpros-golden-torso-hero.jpg",
+      "sizes": "800x1200",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://aestheticpros.blogspot.com/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon",
+      "purpose": "any"
+    }
+  ]
 }
