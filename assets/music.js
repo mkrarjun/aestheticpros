@@ -33,7 +33,7 @@
     var n;
     while ((n = w.nextNode())) {
       var v = n.nodeValue, o = v;
-      if (v.trim() === 'Ultra') v = '';
+      var map = {'Chest':'Chest acne','Comedonal':'Comedonal acne','Hormonal-pattern':'Hormonal-pattern acne','Inflammatory':'Inflammatory acne','Nodulocystic':'Nodulocystic acne','Routine \u2014 hair, curly/':'Routine \u2014 hair, curly/dry','Routine \u2014 scalp,':'Routine \u2014 scalp, dandruff/oily','Scrubbing harder clears':'Scrubbing harder clears acne','Drinking extra water alone clears':'Drinking extra water alone clears acne','Makeup is the cause of all':'Makeup is the cause of all acne'};       if (map[v.trim()]) v = map[v.trim()];       if (v.trim() === 'Ultra') v = '';
       v = v.split('Ultra tools').join('Tools');
       v = v.split('Ultra library').join('library');
       v = v.split(' Ultra').join('');
