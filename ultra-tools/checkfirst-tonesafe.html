@@ -100,11 +100,11 @@
 
 <section class="card">
 <h3>CheckFirst is growing</h3>
-<p>One checking habit, four moments of doubt. ToneSafe is live first; the rest are being built the same careful way — plain words, visible reasons, never a false “safe.”</p>
+<p>One checking habit, four moments of doubt. All four are live, built the same careful way — plain words, visible reasons, never a false “safe.”</p>
 <div class="road">
-<div><b>InjectCheck</b>Before filler or toxin: packaging, lot, alerts and practitioner questions.</div>
-<div><b>PackMeds</b>Before travel: medicine rules and documents for your destination.</div>
-<div><b>HeatMed</b>Before a heatwave: medicines, heat and older family members.</div>
+<div><b><a href="https://aestheticpros.blogspot.com/p/checkfirst-injectcheck.html" style="color:inherit">InjectCheck</a></b>Before filler or toxin: packaging, lot, alerts and practitioner questions.</div>
+<div><b><a href="https://aestheticpros.blogspot.com/p/checkfirst-packmeds.html" style="color:inherit">PackMeds</a></b>Before travel: medicine rules and documents for your destination.</div>
+<div><b><a href="https://aestheticpros.blogspot.com/p/checkfirst-heatmed.html" style="color:inherit">HeatMed</a></b>Before a heatwave: medicines, heat and older family members.</div>
 </div>
 </section>
 <p class="foot">AestheticPros · Doctor-led education · <a href="https://aestheticpros.blogspot.com/p/tools.html">All tools</a> · <a href="https://aestheticpros.blogspot.com/p/hair-shed-timeline.html">Hair Shed Timeline</a> · <a href="https://aestheticpros.blogspot.com/p/treatment-downtime-timeline.html">Treatment Downtime</a></p>
@@ -114,7 +114,8 @@
  var rules=[
   {keys:['mercur','calomel','cinnabaris'],level:'bad',name:'Mercury-type ingredient',why:'Mercury in skin creams can poison the body over time — kidneys and nerves included. Regulators in many countries ban or warn against it. Do not use it; ask a doctor or pharmacist how to dispose of it.'},
   {keys:['lead acetate','lead '],level:'bad',name:'Lead-type ingredient',why:'Lead has no place in a leave-on skin cream. Stop and get medical advice, especially for children or in pregnancy.'},
-  {keys:['clobetasol','betamethasone','mometasone','fluocinolone','hydrocortisone','triamcinolone','dexamethasone','prednisolone','steroid'],level:'bad',name:'Steroid in the tube',why:'Steroids can lighten skin fast, then thin it, trigger pimples and rebound darkening when stopped. On the face this needs a doctor’s plan — never a cosmetic promise.'},
+  {keys:['clobetasol','betamethasone','mometasone','fluocinolone','hydrocortisone','triamcinolone','dexamethasone','prednisolone','methylprednisolone','halobetasol','fluocinonide','desoximetasone','clobetasone','beclometasone','cortisone','steroid'],level:'bad',name:'Steroid in the tube',why:'Steroids can lighten skin fast, then thin it, trigger pimples and rebound darkening when stopped. On the face this needs a doctor’s plan — never a cosmetic promise.'},
+  {keys:['monobenzone','monobenzyl'],level:'bad',name:'Monobenzone — permanent lightening drug',why:'This can permanently remove colour from skin and is only for specific doctor-led cases. Never use it as a cosmetic cream.'},
   {keys:['hydroquinone'],level:'warn',name:'Hydroquinone',why:'A real dark-spot ingredient, but strength and duration matter. Long or unsupervised use can irritate or, rarely, darken skin in a stubborn way. Doctor-supervised use is very different from a market cream.'},
   {keys:['tretinoin','isotretinoin','adapalene'],level:'warn',name:'Strong retinoid medicine',why:'This is prescription-type strength in many countries. It can peel and burn, makes sun damage easier, and must be avoided in pregnancy. It should come with a doctor’s instructions.'},
   {keys:['kojic'],level:'warn',name:'Kojic acid',why:'Common in brightening products. Usually a milder path, but it can irritate sensitive skin — patch test and stop if burning persists.'},
@@ -128,7 +129,7 @@
  var symptom=flags.indexOf('burn')>-1||flags.indexOf('thin')>-1||flags.indexOf('acne')>-1||flags.indexOf('dark')>-1;
  var level,title;
  if(hasBad||symptom){level='bad';title='Stop — ask a doctor before using this';}
- else if(hasWarn||a.label==='none'||a.label==='secret'||a.claim==='fast'||flags.indexOf('pregnant')>-1||flags.indexOf('long')>-1){level='warn';title='Pause — real caution needed';}
+ else if(hasWarn||!text.trim()||a.label==='partial'||a.label==='none'||a.label==='secret'||a.claim==='fast'||flags.indexOf('pregnant')>-1||flags.indexOf('long')>-1){level='warn';title='Pause — real caution needed';}
  else{level='ok';title='No red flag in what you typed';}
  var notes=[];
  if(a.label==='none'||a.label==='secret')notes.push('No full ingredient list means nobody can honestly check this product. “Herbal” or “secret formula” on the front is marketing, not evidence.');
