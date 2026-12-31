@@ -1,0 +1,72 @@
+<!-- AestheticPros CheckFirst HeatMed fetch-injected fragment namespace apheat- education only never guarantees safety -->
+<div class="apheat-root" id="apheat-root"><style>
+.apheat-root{--bg:#070707;--panel:#121110;--panel2:#1c1915;--ivory:#f6efdd;--muted:#bdb096;--gold:#f5b225;--gold2:#ffd76a;--line:rgba(245,178,37,.30);--red:#ff7a6b;--amber:#ffc93c;--green:#8fe0a2;position:relative;clear:both;margin-top:28px;border-radius:26px;overflow:hidden;background:radial-gradient(900px 520px at 50% -10%,rgba(245,178,37,.18),transparent 60%),var(--bg);color:var(--ivory);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.apheat-root *{box-sizing:border-box} .apheat-root .wrap{max-width:980px;margin:auto;padding:36px 16px 64px}
+.apheat-root .brand{letter-spacing:.38em;font-size:11px;color:var(--gold);text-transform:uppercase;text-align:center;margin:0 0 12px;position:static;float:none;clear:both;display:block}
+.apheat-root .kicker{text-align:center;font-family:Georgia,serif;font-size:clamp(26px,5vw,40px);line-height:1.15;margin:0 0 10px;color:var(--ivory)}
+.apheat-root .kicker em{color:var(--gold2)} .apheat-root .sub{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 20px}
+.apheat-root .sub::first-letter{float:none;font-size:inherit;padding:0;margin:0}
+.apheat-root .disclaimer{border:1px solid var(--line);background:rgba(245,178,37,.07);border-radius:14px;padding:13px 15px;font-size:13px;color:#e8dcbc}
+.apheat-root .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:18px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.apheat-root label{font-size:12px;color:var(--muted);display:block;margin:16px 0 7px;text-transform:uppercase;letter-spacing:.07em}
+.apheat-root select,.apheat-root input{width:100%;background:#0c0b0a;color:var(--ivory);border:1px solid var(--line);border-radius:13px;padding:13px;font:inherit;min-height:48px}
+.apheat-root .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px} .apheat-root .checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.apheat-root .check{display:flex;gap:10px;align-items:flex-start;background:#0c0b0a;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;cursor:pointer;text-transform:none;letter-spacing:0;color:var(--ivory);margin:0}
+.apheat-root .check input{width:20px;height:20px;accent-color:var(--gold);flex:none;margin-top:2px}
+.apheat-root button{appearance:none;border:0;border-radius:14px;padding:15px 18px;font-weight:800;font-size:15px;cursor:pointer;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;width:100%;margin-top:18px;min-height:54px}
+.apheat-root button.secondary{background:transparent;color:var(--gold2);border:1px solid var(--line)}
+.apheat-root .samples{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px} .apheat-root .samples button{width:auto;margin:0;padding:9px 13px;min-height:40px;font-size:13px;background:transparent;color:var(--gold2);border:1px solid var(--line)}
+.apheat-root .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px} .apheat-root .hidden{display:none!important}
+.apheat-root .verdict{border:1px solid var(--line);border-radius:17px;padding:19px;background:#0d0c0b}
+.apheat-root .verdict h2{font-family:Georgia,serif;font-weight:500;margin:8px 0 6px;font-size:29px;line-height:1.15;color:var(--ivory)}
+.apheat-root .pill{display:inline-block;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:800}
+.apheat-root .pill.ok{background:rgba(143,224,162,.12);color:var(--green);border:1px solid rgba(143,224,162,.45)}
+.apheat-root .pill.warn{background:rgba(255,201,60,.14);color:var(--amber);border:1px solid rgba(255,201,60,.5)}
+.apheat-root .pill.stop{background:rgba(255,122,107,.14);color:var(--red);border:1px solid rgba(255,122,107,.55)}
+.apheat-root ul{padding-left:20px} .apheat-root li{margin:7px 0} .apheat-root .muted{color:var(--muted);font-size:14px}
+.apheat-root .roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px} .apheat-root .roadmap div{border:1px solid var(--line);border-radius:12px;padding:11px;text-align:center;font-size:12px;color:var(--muted)} .apheat-root .roadmap b{color:var(--gold2);display:block}
+@media(max-width:640px){.apheat-root .grid,.apheat-root .checks,.apheat-root .btns{grid-template-columns:1fr}.apheat-root .roadmap{grid-template-columns:1fr 1fr}}
+@media print{.apheat-root button,.apheat-root .samples{display:none}}
+</style><div class="wrap">
+<p class="brand">AestheticPros · CheckFirst</p><p class="kicker">Before the heat, <em>check first.</em></p><p class="sub">A plain-words heat-and-medicines plan for older adults, caregivers and anyone on daily medicines — in every climate.</p>
+<div class="disclaimer"><b>Education only.</b> This cannot judge personal risk or change doses. Never stop a prescribed medicine because of heat without your doctor. Nothing you enter leaves this device.</div>
+<div class="card"><div class="grid"><div><label for="apheat-age">Who is this for?</label><select id="apheat-age"><option value="adult">Adult under 65</option><option value="older">65 or older</option><option value="child">Child</option><option value="pregnant">Pregnant</option></select></div><div><label for="apheat-heat">Heat today</label><select id="apheat-heat"><option value="warm">Warm day</option><option value="hot">Very hot / heatwave</option><option value="extreme">Extreme heat or humid heat</option><option value="work">Outdoor work / exercise in heat</option></select></div></div><label>Tick medicines / situations that apply</label><div class="checks"><label class="check"><input type="checkbox" id="apheat-diuretic"><span>Water pill / diuretic (makes you pass more urine)</span></label><label class="check"><input type="checkbox" id="apheat-bp"><span>Blood-pressure or heart medicine (including beta blocker)</span></label><label class="check"><input type="checkbox" id="apheat-mind"><span>Antidepressant, antipsychotic or strong allergy/sleep medicine</span></label><label class="check"><input type="checkbox" id="apheat-diabetes"><span>Diabetes medicine or insulin</span></label><label class="check"><input type="checkbox" id="apheat-fluidlimit"><span>Doctor told me to limit fluids (heart/kidney condition)</span></label><label class="check"><input type="checkbox" id="apheat-alone"><span>Lives alone or no cool room / fan / air-conditioning</span></label><label class="check"><input type="checkbox" id="apheat-symptoms"><span>Now: confusion, fainting, vomiting, chest pain, very hot/dry skin, or stopped sweating</span></label><label class="check"><input type="checkbox" id="apheat-mild"><span>Now: headache, dizziness, nausea, cramps or unusual tiredness</span></label></div>
+<div class="samples" id="apheat-samples"></div>
+<button id="apheat-go" type="button">Check first</button></div>
+<div class="card hidden" id="apheat-out" aria-live="polite"></div>
+<div class="roadmap"><div><b>ToneSafe</b>brightening creams</div><div><b>InjectCheck</b>injectable visits</div><div><b>PackMeds</b>travel medicines</div><div><b>HeatMed</b>heat + medicines</div></div>
+</div><script>
+(function(){ 
+function evaluate(s){var reasons=[],steps=[],level="ok";
+if(s.symptoms){level="stop";reasons.push("Confusion, fainting, vomiting, chest pain, very hot/dry skin or stopped sweating in heat can be heatstroke or another emergency.");steps.push("Call emergency services now, move to shade/cool place, loosen clothing and cool the skin with wet cloths/fanning while waiting. Do not give fluids if confused or vomiting.");}
+if(s.mild){if(level!=="stop")level="caution";reasons.push("Headache, dizziness, nausea, cramps or unusual tiredness in heat are early warning signs — stop, cool down and reassess.");steps.push("Stop activity, sit in shade/cool room, sip fluids if allowed, and seek medical advice if symptoms do not settle quickly or worsen.");}
+if(s.age==="older"||s.age==="child"||s.age==="pregnant"){if(level!=="stop")level="caution";reasons.push("Older adults, children and pregnancy need earlier cooling and closer check-ins in heat.");}
+if(s.heat==="hot"||s.heat==="extreme"||s.heat==="work"){if(level!=="stop")level="caution";reasons.push("Very hot, humid or exertion heat raises risk faster than temperature alone suggests.");}
+[["diuretic","Water pills can add to fluid and salt loss in heat."],["bp","Some blood-pressure/heart medicines, including beta blockers, can blunt sweating, thirst or heart response to heat."],["mind","Some antidepressant, antipsychotic and strong allergy/sleep medicines can reduce sweating or heat awareness."],["diabetes","Diabetes and insulin storage/illness in heat need extra care; dehydration can destabilise sugar levels."]].forEach(function(x){if(s[x[0]]){if(level!=="stop")level="caution";reasons.push(x[1]);}});
+if(s.fluidlimit){if(level!=="stop")level="caution";reasons.push("You have a fluid limit — generic 'drink much more water' advice may be unsafe for you. Your own doctor's limit wins.");}
+if(s.alone){if(level!=="stop")level="caution";reasons.push("Living alone or having no cool space removes the safety net if symptoms start.");}
+if(!reasons.length)reasons.push("No extra heat-risk factor was ticked — basic heat care still applies to everyone.");
+steps.push("Never stop or skip a prescribed medicine because of heat unless your own doctor tells you to.");
+steps.push("Plan the coolest hours, shade breaks, loose clothing, and a cool room; check on each other twice a day in a heatwave.");
+steps.push(s.fluidlimit?"Follow your personal fluid limit and ask your doctor for a heat-day plan before the next hot spell.":"Drink regularly and include normal meals/salts unless your doctor gave different advice.");
+steps.push("Keep medicines out of hot cars and direct sun; check storage temperature on the pack.");
+return {level:level,headline:level==="stop"?"Treat this as urgent now.":(level==="caution"?"Make a heat plan before the hottest hours.":"Basic heat care, with eyes open."),note:"This cannot judge your personal risk or change any dose. Your doctor/pharmacist who knows your medicines wins over general advice.",reasons:reasons,steps:steps,questions:["Which of my medicines raise heat risk, and what should I watch for?","How much fluid is right for me on a very hot day?","When should I seek urgent care rather than rest at home?","How should I store these medicines in heat?"]}; }
+
+if(typeof module!=="undefined"&&module.exports){module.exports={evaluate:evaluate};return;}
+var root=document.getElementById("apheat-root"); if(!root) return;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function render(r){var out=root.querySelector("#apheat-out");out.classList.remove("hidden");
+var pill=r.level==="stop"?"stop":(r.level==="caution"?"warn":"ok");
+var label=r.level==="stop"?"STOP — check before you proceed":(r.level==="caution"?"CAUTION — fix these first":"NO RED FLAG IN YOUR ANSWERS");
+out.innerHTML='<div class="verdict"><span class="pill '+pill+'">'+label+'</span><h2>'+esc(r.headline)+'</h2><p class="muted">'+esc(r.note)+'</p><h3>Why</h3><ul>'+r.reasons.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ul><h3>Your next steps</h3><ul>'+r.steps.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ul><h3>Ask / confirm</h3><ul>'+r.questions.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ul><div class="btns"><button type="button" class="secondary" id="apheat-copy">Copy summary</button><button type="button" class="secondary" id="apheat-print">Print / save PDF</button></div></div>';
+out.scrollIntoView({behavior:"smooth",block:"start"});
+root.querySelector("#apheat-copy").onclick=function(){var t=label+"\n"+r.headline+"\n"+r.reasons.join("\n")+"\nNext: "+r.steps.join("; ");if(navigator.clipboard)navigator.clipboard.writeText(t);this.textContent="Copied";};
+root.querySelector("#apheat-print").onclick=function(){window.print();};}
+
+function state(){var s={age:root.querySelector("#apheat-age").value,heat:root.querySelector("#apheat-heat").value};["diuretic","bp","mind","diabetes","fluidlimit","alone","symptoms","mild"].forEach(function(k){s[k]=root.querySelector("#apheat-"+k).checked;});return s;}
+root.querySelector("#apheat-go").onclick=function(){render(evaluate(state()));};
+var samples=[["Older + water pill",{age:"older",heat:"hot",diuretic:1,bp:1,alone:1}],["Fluid limit",{age:"adult",heat:"extreme",fluidlimit:1,diabetes:1}],["Emergency signs",{age:"older",heat:"extreme",symptoms:1}]];
+samples.forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x[0];b.onclick=function(){root.querySelector("#apheat-age").value=x[1].age;root.querySelector("#apheat-heat").value=x[1].heat;["diuretic","bp","mind","diabetes","fluidlimit","alone","symptoms","mild"].forEach(function(k){root.querySelector("#apheat-"+k).checked=!!x[1][k];});render(evaluate(state()));};root.querySelector("#apheat-samples").appendChild(b);});
+
+})();
+</script></div>

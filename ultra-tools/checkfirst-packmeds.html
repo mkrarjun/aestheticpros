@@ -1,0 +1,77 @@
+<!-- AestheticPros CheckFirst PackMeds fetch-injected fragment namespace appack- education only never guarantees safety -->
+<div class="appack-root" id="appack-root"><style>
+.appack-root{--bg:#070707;--panel:#121110;--panel2:#1c1915;--ivory:#f6efdd;--muted:#bdb096;--gold:#f5b225;--gold2:#ffd76a;--line:rgba(245,178,37,.30);--red:#ff7a6b;--amber:#ffc93c;--green:#8fe0a2;position:relative;clear:both;margin-top:28px;border-radius:26px;overflow:hidden;background:radial-gradient(900px 520px at 50% -10%,rgba(245,178,37,.18),transparent 60%),var(--bg);color:var(--ivory);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.appack-root *{box-sizing:border-box} .appack-root .wrap{max-width:980px;margin:auto;padding:36px 16px 64px}
+.appack-root .brand{letter-spacing:.38em;font-size:11px;color:var(--gold);text-transform:uppercase;text-align:center;margin:0 0 12px;position:static;float:none;clear:both;display:block}
+.appack-root .kicker{text-align:center;font-family:Georgia,serif;font-size:clamp(26px,5vw,40px);line-height:1.15;margin:0 0 10px;color:var(--ivory)}
+.appack-root .kicker em{color:var(--gold2)} .appack-root .sub{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 20px}
+.appack-root .sub::first-letter{float:none;font-size:inherit;padding:0;margin:0}
+.appack-root .disclaimer{border:1px solid var(--line);background:rgba(245,178,37,.07);border-radius:14px;padding:13px 15px;font-size:13px;color:#e8dcbc}
+.appack-root .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:18px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.appack-root label{font-size:12px;color:var(--muted);display:block;margin:16px 0 7px;text-transform:uppercase;letter-spacing:.07em}
+.appack-root select,.appack-root input{width:100%;background:#0c0b0a;color:var(--ivory);border:1px solid var(--line);border-radius:13px;padding:13px;font:inherit;min-height:48px}
+.appack-root .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px} .appack-root .checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.appack-root .check{display:flex;gap:10px;align-items:flex-start;background:#0c0b0a;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;cursor:pointer;text-transform:none;letter-spacing:0;color:var(--ivory);margin:0}
+.appack-root .check input{width:20px;height:20px;accent-color:var(--gold);flex:none;margin-top:2px}
+.appack-root button{appearance:none;border:0;border-radius:14px;padding:15px 18px;font-weight:800;font-size:15px;cursor:pointer;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;width:100%;margin-top:18px;min-height:54px}
+.appack-root button.secondary{background:transparent;color:var(--gold2);border:1px solid var(--line)}
+.appack-root .samples{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px} .appack-root .samples button{width:auto;margin:0;padding:9px 13px;min-height:40px;font-size:13px;background:transparent;color:var(--gold2);border:1px solid var(--line)}
+.appack-root .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px} .appack-root .hidden{display:none!important}
+.appack-root .verdict{border:1px solid var(--line);border-radius:17px;padding:19px;background:#0d0c0b}
+.appack-root .verdict h2{font-family:Georgia,serif;font-weight:500;margin:8px 0 6px;font-size:29px;line-height:1.15;color:var(--ivory)}
+.appack-root .pill{display:inline-block;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:800}
+.appack-root .pill.ok{background:rgba(143,224,162,.12);color:var(--green);border:1px solid rgba(143,224,162,.45)}
+.appack-root .pill.warn{background:rgba(255,201,60,.14);color:var(--amber);border:1px solid rgba(255,201,60,.5)}
+.appack-root .pill.stop{background:rgba(255,122,107,.14);color:var(--red);border:1px solid rgba(255,122,107,.55)}
+.appack-root ul{padding-left:20px} .appack-root li{margin:7px 0} .appack-root .muted{color:var(--muted);font-size:14px}
+.appack-root .roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px} .appack-root .roadmap div{border:1px solid var(--line);border-radius:12px;padding:11px;text-align:center;font-size:12px;color:var(--muted)} .appack-root .roadmap b{color:var(--gold2);display:block}
+@media(max-width:640px){.appack-root .grid,.appack-root .checks,.appack-root .btns{grid-template-columns:1fr}.appack-root .roadmap{grid-template-columns:1fr 1fr}}
+@media print{.appack-root button,.appack-root .samples{display:none}}
+</style><div class="wrap">
+<p class="brand">AestheticPros · CheckFirst</p><p class="kicker">Before you fly, <em>pack first.</em></p><p class="sub">A plain-words travel-medicine checklist for every country — prescription, doctor letter, hand luggage, temperature and transit rules.</p>
+<div class="disclaimer"><b>Education only.</b> This cannot say any medicine is allowed anywhere. Always confirm official destination and transit rules. Nothing you enter leaves this device.</div>
+<div class="card"><div class="grid"><div><label for="appack-kind">Medicine type</label><select id="appack-kind"><option value="regular">Regular daily medicine</option><option value="controlled">Strong pain, sleep, anxiety or ADHD medicine</option><option value="insulin">Insulin / injectable / pen</option><option value="inhaler">Inhaler / allergy emergency pen</option><option value="blood">Blood thinner / heart medicine</option><option value="antibiotic">Antibiotic course</option><option value="otc">Over-the-counter, herbal or supplement</option></select></div><div><label for="appack-trip">Trip shape</label><select id="appack-trip"><option value="direct">Direct, one destination</option><option value="transit">Stopover / transit country</option><option value="multi">Several countries</option><option value="long">Long stay, large quantity</option></select></div></div><label>Tick everything that is true</label><div class="checks"><label class="check"><input type="checkbox" id="appack-rx"><span>I have a prescription copy (paper + phone photo)</span></label><label class="check"><input type="checkbox" id="appack-letter"><span>I have a doctor letter listing medicine, dose and why I take it</span></label><label class="check"><input type="checkbox" id="appack-original"><span>Medicines are in original labelled packaging</span></label><label class="check"><input type="checkbox" id="appack-hand"><span>Essential medicines will be in my hand luggage</span></label><label class="check"><input type="checkbox" id="appack-extra"><span>I packed extra days in case of delays</span></label><label class="check"><input type="checkbox" id="appack-temp"><span>A medicine must stay cool / not freeze</span></label><label class="check"><input type="checkbox" id="appack-loose"><span>Some pills are loose or in an unlabelled box</span></label><label class="check"><input type="checkbox" id="appack-checkedonly"><span>My only supply will be in checked baggage</span></label></div>
+<div class="samples" id="appack-samples"></div>
+<button id="appack-go" type="button">Check first</button></div>
+<div class="card hidden" id="appack-out" aria-live="polite"></div>
+<div class="roadmap"><div><b>ToneSafe</b>brightening creams</div><div><b>InjectCheck</b>injectable visits</div><div><b>PackMeds</b>travel medicines</div><div><b>HeatMed</b>heat + medicines</div></div>
+</div><script>
+(function(){ 
+function evaluate(s){var reasons=[],steps=[],level="ok";
+if(s.kind==="controlled"){level="caution";reasons.push("Strong pain, sleep, anxiety and ADHD medicines are controlled in many countries. Rules differ by destination and transit country — some need advance permission.");}
+if(s.kind==="insulin"){if(level!=="stop")level="caution";reasons.push("Insulin and pens need temperature care and security screening explanation; never let them freeze or bake in a hot car.");}
+if(s.kind==="inhaler")reasons.push("Inhalers and allergy emergency pens should stay with you, not in the hold.");
+if(s.trip==="transit"||s.trip==="multi"){if(level!=="stop")level="caution";reasons.push("Transit and multi-country trips mean every country's rules count, not only the final destination.");}
+if(s.trip==="long"){if(level!=="stop")level="caution";reasons.push("Large quantities can look like supply for others. A doctor letter with quantity and duration matters more.");}
+if(!s.rx){level=s.kind==="otc"?(level==="stop"?"stop":"caution"):"stop";reasons.push("No prescription copy confirmed. For prescription medicines, carry paper plus a phone photo.");}
+if(s.kind==="controlled"&&!s.letter){level="stop";reasons.push("Controlled medicine without a doctor letter is the highest-risk gap in your answers.");}
+if(!s.original||s.loose){if(level!=="stop")level="caution";reasons.push("Loose or unlabelled pills cannot be identified quickly by officials or a doctor abroad.");}
+if(!s.hand||s.checkedonly){level="stop";reasons.push("Essential medicine only in checked baggage can be lost, delayed, frozen or overheated.");}
+if(!s.extra){if(level!=="stop")level="caution";reasons.push("No extra days packed — delays, lost bags and changed flights are common.");}
+if(s.temp){if(level!=="stop")level="caution";reasons.push("Temperature-sensitive medicine needs a cool pouch, hand luggage, and the maker's storage range checked before travel.");}
+if(!reasons.length)reasons.push("Your answers cover prescription, letter, original packaging, hand luggage and spare supply.");
+steps.push("Check the official embassy/government and airline pages for destination AND transit countries before you fly; save screenshots.");
+steps.push("Carry prescription + doctor letter (generic name, dose, quantity, reason) in hand luggage and on your phone.");
+steps.push("Keep original labelled packs; split essential supply between hand luggage and a second bag where allowed.");
+steps.push("Pack extra days, set dose alarms across time zones, and ask your prescriber how to shift timing — do not guess.");
+if(s.temp)steps.push("Use an insulated pouch, avoid direct ice contact unless the maker allows it, and tell security before screening.");
+return {level:level,headline:level==="stop"?"Do not fly yet — close these medicine gaps.":(level==="caution"?"Mostly ready, with checks still to do.":"Your packing answers look careful — still confirm official rules."),note:"This tool cannot say a medicine is allowed in any country. Only official destination/transit rules can do that.",reasons:reasons,steps:steps,questions:["Is this exact medicine, strength and quantity allowed at destination and transit?","Do I need advance permission or a special certificate?","How should I shift dose times across time zones?","What temperature range must this medicine stay in?"]}; }
+
+if(typeof module!=="undefined"&&module.exports){module.exports={evaluate:evaluate};return;}
+var root=document.getElementById("appack-root"); if(!root) return;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function render(r){var out=root.querySelector("#appack-out");out.classList.remove("hidden");
+var pill=r.level==="stop"?"stop":(r.level==="caution"?"warn":"ok");
+var label=r.level==="stop"?"STOP — check before you proceed":(r.level==="caution"?"CAUTION — fix these first":"NO RED FLAG IN YOUR ANSWERS");
+out.innerHTML='<div class="verdict"><span class="pill '+pill+'">'+label+'</span><h2>'+esc(r.headline)+'</h2><p class="muted">'+esc(r.note)+'</p><h3>Why</h3><ul>'+r.reasons.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ul><h3>Your next steps</h3><ul>'+r.steps.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ul><h3>Ask / confirm</h3><ul>'+r.questions.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ul><div class="btns"><button type="button" class="secondary" id="appack-copy">Copy summary</button><button type="button" class="secondary" id="appack-print">Print / save PDF</button></div></div>';
+out.scrollIntoView({behavior:"smooth",block:"start"});
+root.querySelector("#appack-copy").onclick=function(){var t=label+"\n"+r.headline+"\n"+r.reasons.join("\n")+"\nNext: "+r.steps.join("; ");if(navigator.clipboard)navigator.clipboard.writeText(t);this.textContent="Copied";};
+root.querySelector("#appack-print").onclick=function(){window.print();};}
+
+function state(){var s={kind:root.querySelector("#appack-kind").value,trip:root.querySelector("#appack-trip").value};["rx","letter","original","hand","extra","temp","loose","checkedonly"].forEach(function(k){s[k]=root.querySelector("#appack-"+k).checked;});return s;}
+root.querySelector("#appack-go").onclick=function(){render(evaluate(state()));};
+var samples=[["Careful traveller",{kind:"regular",trip:"direct",rx:1,letter:1,original:1,hand:1,extra:1}],["Controlled + transit",{kind:"controlled",trip:"transit",rx:1,original:1,hand:1}],["Loose pills, checked bag",{kind:"regular",trip:"direct",loose:1,checkedonly:1}]];
+samples.forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x[0];b.onclick=function(){root.querySelector("#appack-kind").value=x[1].kind;root.querySelector("#appack-trip").value=x[1].trip;["rx","letter","original","hand","extra","temp","loose","checkedonly"].forEach(function(k){root.querySelector("#appack-"+k).checked=!!x[1][k];});render(evaluate(state()));};root.querySelector("#appack-samples").appendChild(b);});
+
+})();
+</script></div>
